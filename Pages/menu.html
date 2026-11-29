@@ -16,25 +16,52 @@
 
     <section id="search-options">
         <input type="text" id="search-bar" placeholder="Search..." aria-label="Search the menu">
-        <div id="search-categories">
-            <h1>Categories</h1>
+        <fieldset id="search-categories">
+            <legend>Categories</legend>
             <div id="category-buttons">
-                <button class="category-button menu-button active" data-category="all">All</button>
-                <button class="category-button menu-button" data-category="sushi">Sushi</button>
-                <button class="category-button menu-button" data-category="ramen">Ramen</button>
-                <button class="category-button menu-button" data-category="desserts">Desserts</button>
-                <button class="category-button menu-button" data-category="drinks">Drinks</button>
+                <label class="option">
+                    <input type="radio" name="category" value="all" checked>
+                    <span>All</span>
+                </label>
+                <label class="option">
+                    <input type="radio" name="category" value="sushi">
+                    <span>Sushi</span>
+                </label>
+                <label class="option">
+                    <input type="radio" name="category" value="ramen">
+                    <span>Ramen</span>
+                </label>
+                <label class="option">
+                    <input type="radio" name="category" value="desserts">
+                    <span>Desserts</span>
+                </label>
+                <label class="option">
+                    <input type="radio" name="category" value="drinks">
+                    <span>Drinks</span>
+                </label>
             </div>
-        </div>
-        <div id="search-filters">
-            <h1>Filters</h1>
+        </fieldset>
+        <fieldset id="search-filters">
+            <legend>Filters</legend>
             <div id="filter-buttons">
-                <button class="filter-button menu-button" data-filter="vegetarian">Vegetarian</button>
-                <button class="filter-button menu-button" data-filter="vegan">Vegan</button>
-                <button class="filter-button menu-button" data-filter="gluten-free">Gluten-Free</button>
-                <button class="filter-button menu-button" data-filter="spicy">Spicy</button>
+                <label class="option">
+                    <input type="checkbox" name="filter" value="vegetarian">
+                    <span>Vegetarian</span>
+                </label>
+                <label class="option">
+                    <input type="checkbox" name="filter" value="vegan">
+                    <span>Vegan</span>
+                </label>
+                <label class="option">
+                    <input type="checkbox" name="filter" value="gluten-free">
+                    <span>Gluten-Free</span>
+                </label>
+                <label class="option">
+                    <input type="checkbox" name="filter" value="spicy">
+                    <span>Spicy</span>
+                </label>
             </div>
-        </div>
+        </fieldset>
     </section>
 
     <section id="menu">

@@ -1,5 +1,6 @@
 let menuItems = document.getElementById("menu-items");
-let menuButtons = document.querySelectorAll(".menu-button");
+let categoryInputs = document.querySelectorAll('input[name="category"]');
+let filterInputs = document.querySelectorAll('input[name="filter"]');
 let searchBar = document.getElementById("search-bar");
 let categories = ["sushi", "ramen", "desserts", "drinks"];
 let summary = document.getElementById("menu-summary");
@@ -86,9 +87,7 @@ function buttonTemplate(button){
 
 
 function render(){
-    menuButtons.forEach(function(button){
-        setPressed(button)
-    });
+    setChecked();
 
     const visible = products.filter(filterFunc);
 
@@ -101,42 +100,34 @@ function render(){
 }
 
 
-function setPressed(button){
-    if (button.getAttribute("data-category") != null){
-        let isActive = false;
-        button.getAttribute("data-category") == state.category ? isActive = true : isActive = false;
-        button.classList.toggle("active", isActive);
-        button.setAttribute("aria-pressed", isActive);
-    }
-    else if (button.getAttribute("data-filter")){
-        let isActive = false;
-        state.filters.includes(button.getAttribute("data-filter")) ? isActive = true : isActive = false;
-        button.classList.toggle("active", isActive);
-        button.setAttribute("aria-pressed", isActive);
-    }
+function setChecked(){
+    categoryInputs.forEach(function(input){
+        input.checked = input.value === state.category;
+    });
+    filterInputs.forEach(function(input){
+        input.checked = state.filters.includes(input.value);
+    });
 }
 
 
-menuButtons.forEach(function (item) {
-  if (item.getAttribute("data-category") != null) {
-        item.addEventListener("click", function () {
-            state.category = item.getAttribute("data-category");
-            setParams();
-        });
-  } else if (item.getAttribute("data-filter")) {
-    item.addEventListener("click", function () {
-        const filter = item.getAttribute("data-filter");
-        if (!filter) return;
+categoryInputs.forEach(function (input) {
+    input.addEventListener("change", function () {
+        state.category = input.value;
+        setParams();
+    });
+});
 
-        const index = state.filters.indexOf(filter);
-        if (index === -1) {
-            state.filters.push(filter);
-        } else {
+
+filterInputs.forEach(function (input) {
+    input.addEventListener("change", function () {
+        const index = state.filters.indexOf(input.value);
+        if (input.checked && index === -1) {
+            state.filters.push(input.value);
+        } else if (!input.checked && index !== -1) {
             state.filters.splice(index, 1);
         }
         setParams();
     });
-  }
 });
 
 
