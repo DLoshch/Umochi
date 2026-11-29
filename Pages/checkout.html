@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Umochi - Checkout</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+    <site-header root="../"></site-header>
+
+    <section id="checkout">
+        <h1 id="checkout-title">Checkout</h1>
+
+        <form id="checkout-form">
+            <div id="checkout-fields">
+                <section class="checkout-card" aria-labelledby="details-title">
+                    <h2 id="details-title">Your details</h2>
+                    <fieldset class="checkout-options">
+                        <legend>Order type</legend>
+                    <label class="option">
+                        <input type="radio" name="order-type" value="delivery" checked>
+                        <span>Delivery</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="order-type" value="collection">
+                        <span>Collection</span>
+                    </label>
+                    </fieldset>
+                    <div class="field-row">
+                    <div class="field">
+                        <label for="first-name">First name</label>
+                        <input type="text" id="first-name" name="first-name" autocomplete="given-name" required placeholder="John">
+                    </div>
+                    <div class="field">
+                        <label for="last-name">Last name</label>
+                        <input type="text" id="last-name" name="last-name" autocomplete="family-name" required placeholder="Doe">
+                    </div>
+                    </div>
+                    <div class="field-row">
+                    <div class="field">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" autocomplete="tel" required placeholder="085 123 4567">
+                    </div>
+                    </div>
+                </section>
+
+                <section id="address-card" class="checkout-card" aria-labelledby="address-title">
+                    <h2 id="address-title">Delivery address</h2>
+                    <div class="field-row">
+                    <div class="field">
+                        <label for="street">Street</label>
+                        <input type="text" id="street" name="street" autocomplete="address-line1" placeholder="Denny Street">
+                    </div>
+                    <div class="field">
+                        <label for="house">House or apartment</label>
+                        <input type="text" id="house" name="house" autocomplete="address-line2" placeholder="Apt 4B">
+                    </div>
+                    </div>
+                    <div class="field-row field-row-single">
+                    <div class="field">
+                        <label for="city">City</label>
+                        <input type="text" id="city" name="city" autocomplete="address-level2" placeholder="Tralee">
+                    </div>
+                    </div>
+                    <div class="field-row field-row-single">
+                    <div class="field">
+                        <label for="eircode">Eircode</label>
+                        <input type="text" id="eircode" name="eircode" autocomplete="postal-code" placeholder="V92 X123">
+                    </div>
+                    </div>
+                </section>
+
+                <section class="checkout-card" aria-labelledby="payment-title">
+                    <h2 id="payment-title">Payment</h2>
+                    <fieldset class="checkout-options">
+                        <legend class="visually-hidden">Payment method</legend>
+                    <label class="option">
+                        <input type="radio" name="payment" value="card" checked>
+                        <span>Card</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="payment" value="cash">
+                        <span>Cash</span>
+                    </label>
+                    </fieldset>
+                    <div id="card-fields">
+                        <div class="field-row field-row-single">
+                            <div class="field">
+                                <label for="card-number">Card number</label>
+                                <input type="text" id="card-number" inputmode="numeric" autocomplete="cc-number" placeholder="1234 1234 1234 1234" maxlength="19">
+                            </div>
+                        </div>
+                        <div class="field-row">
+                            <div class="field">
+                                <label for="card-expiry">Expiry date</label>
+                                <input type="text" id="card-expiry" inputmode="numeric" autocomplete="cc-exp" placeholder="MM / YY" maxlength="7">
+                            </div>
+                            <div class="field">
+                                <label for="card-cvv">CVV</label>
+                                <input type="text" id="card-cvv" inputmode="numeric" autocomplete="cc-csc" placeholder="123" maxlength="4">
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <aside id="order-summary" aria-labelledby="summary-title">
+                <h2 id="summary-title">Your order</h2>
+
+                <ul id="summary-items">
+                    <li class="summary-item">
+                        <picture>
+                            <source srcset="../Images/Products/Sushi/classic-set.webp" type="image/webp">
+                            <img src="../Images/Products/Sushi/classic-set.png" alt="" width="800" height="800">
+                        </picture>
+                        <div class="summary-item-info">
+                            <span class="summary-item-name">Classic Set</span>
+                            <span class="summary-item-meta">×1</span>
+                        </div>
+                        <span class="summary-item-price">€24.90</span>
+                    </li>
+                    <li class="summary-item">
+                        <picture>
+                            <source srcset="../Images/Products/Drinks/yuzu-lemonade.webp" type="image/webp">
+                            <img src="../Images/Products/Drinks/yuzu-lemonade.png" alt="" width="800" height="800">
+                        </picture>
+                        <div class="summary-item-info">
+                            <span class="summary-item-name">Yuzu Lemonade</span>
+                            <span class="summary-item-meta">×1</span>
+                        </div>
+                        <span class="summary-item-price">€4.00</span>
+                    </li>
+                </ul>
+
+                <div class="field">
+                    <label for="promo">Promo code</label>
+                    <div id="promo-row">
+                        <input type="text" id="promo" name="promo" autocomplete="off" placeholder="Enter code">
+                        <button id="promo-apply" type="button">Apply</button>
+                    </div>
+                </div>
+
+                <dl id="summary-totals">
+                    <div>
+                        <dt>Subtotal</dt>
+                        <dd>€28.90</dd>
+                    </div>
+                    <div>
+                        <dt>Delivery</dt>
+                        <dd>€2.50</dd>
+                    </div>
+                    <div>
+                        <dt>Discount</dt>
+                        <dd>−€0.00</dd>
+                    </div>
+                    <div class="summary-total">
+                        <dt>Total</dt>
+                        <dd>€31.40</dd>
+                    </div>
+                </dl>
+
+                <button id="place-order" type="submit">Place order</button>
+                <a id="back-to-menu" href="menu.html">← Back to menu</a>
+            </aside>
+        </form>
+    </section>
+
+    <site-footer root="../"></site-footer>
+
+    <script src="../Components/Header.js"></script>
+    <script src="../Components/Footer.js"></script>
+    <script src="../Scripts/hamburger-button.js"></script>
+</body>
+</html>

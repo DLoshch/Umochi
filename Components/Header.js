@@ -18,7 +18,7 @@ class SiteHeader extends HTMLElement {
                         <li><a href="${root}Pages/about.html">About</a></li>
                     </ul>
                 </nav>
-                <a id="cart">
+                <a id="cart" href="${root}Pages/checkout.html">
                     <span>Basket(0)</span>
                     <img src="${root}Icons/basket.svg" alt="shopping basket" width="36">
                 </a>
