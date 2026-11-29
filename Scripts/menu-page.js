@@ -52,7 +52,7 @@ function productTemplate(product){
             </picture>
         </div>
         <div class="menu-item-info">
-            <h3>${product.name}</h3>
+            <h3><a href="product.html?name=${encodeURIComponent(product.name)}">${product.name}</a></h3>
             <p>${product.description}</p>
         </div>
         <div class="menu-item-actions">
