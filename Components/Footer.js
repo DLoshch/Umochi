@@ -1,8 +1,30 @@
 class SiteFooter extends HTMLElement {
     connectedCallback(){
+        const root = this.getAttribute("root") ?? "";
         this.innerHTML = `
         <footer>
             <span id="footer-logo">umochi</span>
+
+            <nav id="footer-nav" aria-label="Sitemap">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="${root}index.html">Home</a></li>
+                    <li><a href="${root}Pages/menu.html">Menu</a></li>
+                    <li><a href="${root}Pages/about.html">About</a></li>
+                    <li><a href="${root}Pages/checkout.html">Basket</a></li>
+                </ul>
+            </nav>
+
+            <nav id="footer-menu" aria-label="Menu categories">
+                <h3>Menu</h3>
+                <ul>
+                    <li><a href="${root}Pages/menu.html?category=sushi">Sushi</a></li>
+                    <li><a href="${root}Pages/menu.html?category=starters">Starters</a></li>
+                    <li><a href="${root}Pages/menu.html?category=ramen">Ramen</a></li>
+                    <li><a href="${root}Pages/menu.html?category=desserts">Desserts</a></li>
+                    <li><a href="${root}Pages/menu.html?category=drinks">Drinks</a></li>
+                </ul>
+            </nav>
 
             <div id="footer-contact">
                 <h3>Contact</h3>

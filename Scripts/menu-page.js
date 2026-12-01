@@ -2,7 +2,7 @@ let menuItems = document.getElementById("menu-items");
 let categoryInputs = document.querySelectorAll('input[name="category"]');
 let filterInputs = document.querySelectorAll('input[name="filter"]');
 let searchBar = document.getElementById("search-bar");
-let categories = ["sushi", "ramen", "desserts", "drinks"];
+let categories = ["sushi", "starters", "ramen", "desserts", "drinks"];
 let summary = document.getElementById("menu-summary");
 let orderBar = document.getElementById("order-bar");
 let orderItems = document.getElementById("order-items");
@@ -163,14 +163,22 @@ function setParams(){
 
 function cartItemTemplate(cartItem){
 
-    data = products.find(function(product){
+    const data = products.find(function(product){
         return product.name == cartItem.name;
     });
 
     return `
-    <div>
-    <img src="../Images/${data.images}">
-    <div>${data.name}</div>
+    <div class="order-item">
+        <picture>
+            <source srcset="../Images/${data.images.replace(/\.[^.]+$/, "")}.webp" type="image/webp">
+            <img src="../Images/${data.images}" alt="">
+        </picture>
+        <div class="order-item-data">
+            <span class="order-item-name">${data.name}</span>
+            <span class="order-item-price">${cartItem.quantity} × €${data.price.toFixed(2)}</span>
+        </div>
+        <span class="order-item-total">€${(data.price * cartItem.quantity).toFixed(2)}</span>
+    </div>
     `
 }
 

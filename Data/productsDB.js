@@ -331,5 +331,68 @@ const products = [
     "tags": ["vegetarian", "vegan", "gluten-free"],
     "stock": 38,
     "images": "Products/Drinks/melon-soda.png"
+  },
+  {
+    "name": "Edamame",
+    "description": "Steamed young soybeans in the pod, finished with flaky sea salt.",
+    "price": 4.5,
+    "category": "starters",
+    "tags": ["vegetarian", "vegan", "gluten-free"],
+    "stock": 30,
+    "images": "Products/Starters/edamame.png"
+  },
+  {
+    "name": "Chicken Karaage",
+    "description": "Crispy Japanese fried chicken, served with a lemon wedge and Japanese mayo.",
+    "price": 7.9,
+    "category": "starters",
+    "tags": [],
+    "stock": 24,
+    "images": "Products/Starters/chicken-karaage.png"
+  },
+  {
+    "name": "Takoyaki",
+    "description": "6 octopus balls with takoyaki sauce, mayo, bonito flakes and nori.",
+    "price": 7.5,
+    "category": "starters",
+    "tags": [],
+    "stock": 20,
+    "images": "Products/Starters/takoyaki.png"
+  },
+  {
+    "name": "Agedashi Tofu",
+    "description": "Lightly fried tofu in warm dashi broth with grated daikon, spring onion and bonito flakes.",
+    "price": 6.5,
+    "category": "starters",
+    "tags": [],
+    "stock": 22,
+    "images": "Products/Starters/agedashi-tofu.png"
+  },
+  {
+    "name": "Miso Soup",
+    "description": "Traditional miso broth with tofu, wakame seaweed and spring onion.",
+    "price": 3.9,
+    "category": "starters",
+    "tags": [],
+    "stock": 40,
+    "images": "Products/Starters/miso-soup.png"
+  },
+  {
+    "name": "Wakame Salad",
+    "description": "Marinated seaweed salad with sesame seeds and a touch of chili.",
+    "price": 5.5,
+    "category": "starters",
+    "tags": ["vegetarian", "vegan"],
+    "stock": 26,
+    "images": "Products/Starters/wakame-salad.png"
+  },
+  {
+    "name": "Shrimp Tempura",
+    "description": "4 crispy tempura shrimp with tentsuyu dipping sauce and grated daikon.",
+    "price": 8.9,
+    "category": "starters",
+    "tags": [],
+    "stock": 18,
+    "images": "Products/Starters/shrimp-tempura.png"
   }
 ]
