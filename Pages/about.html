@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Umochi - About</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+    <site-header root="../"></site-header>
+
+    <main id="about">
+        <section id="about-hero" aria-labelledby="about-title">
+            <div id="about-hero-content">
+                <h1 id="about-title">Japanese food, made with care</h1>
+                <p>Umochi is a family-owned restaurant serving sushi, ramen and Japanese desserts. Our chefs use only the freshest ingredients, so every bite feels like a small trip to Japan.</p>
+                <a class="about-link" href="menu.html">View our menu →</a>
+            </div>
+            <div id="about-hero-image">
+                <picture>
+                    <source srcset="../Images/Restaurant/UmochiShopfrontWide.webp" type="image/webp">
+                    <img src="../Images/Restaurant/UmochiShopfrontWide.jpg" alt="Umochi restaurant on a canal lined with cherry blossoms" width="1920" height="1081">
+                </picture>
+            </div>
+        </section>
+
+        <section aria-labelledby="pillars-title">
+            <h2 id="pillars-title" class="visually-hidden">What we stand for</h2>
+            <ol id="about-pillars">
+                <li>
+                    <h3>Fresh ingredients</h3>
+                    <p>Chosen fresh, prepared the day you eat.</p>
+                </li>
+                <li>
+                    <h3>Made by hand</h3>
+                    <p>Never rushed, never from a packet.</p>
+                </li>
+                <li>
+                    <h3>Family welcome</h3>
+                    <p>Every guest is part of the family.</p>
+                </li>
+            </ol>
+        </section>
+
+        <section id="about-contact" aria-labelledby="contact-title">
+            <div id="about-contact-intro">
+                <h2 id="contact-title">Get in touch</h2>
+                <p>Found a problem on the website or have something else to tell us? Leave a message and we will get back to you.</p>
+                <table id="contact-details">
+                    <tbody>
+                        <tr><th scope="row">Email</th><td><a href="mailto:support@umochi.ie">support@umochi.ie</a></td></tr>
+                        <tr><th scope="row">Phone</th><td><a href="tel:+15550123456">+1 (555) 012-3456</a></td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <form id="contact-form">
+                <fieldset class="checkout-options">
+                    <legend>Message type</legend>
+                    <label class="option">
+                        <input type="radio" name="message-type" value="problem" checked>
+                        <span>Report a problem</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="message-type" value="other">
+                        <span>Something else</span>
+                    </label>
+                </fieldset>
+                <div class="field">
+                    <label for="contact-name">Name</label>
+                    <input type="text" id="contact-name" name="name" autocomplete="name" required placeholder="John Doe">
+                </div>
+                <div class="field">
+                    <label for="contact-email">Email</label>
+                    <input type="email" id="contact-email" name="email" autocomplete="email" required placeholder="john@example.com">
+                </div>
+                <div class="field">
+                    <label for="contact-message">Message</label>
+                    <textarea id="contact-message" name="message" rows="5" required placeholder="Tell us what happened or what is on your mind"></textarea>
+                </div>
+                <button id="send-message" type="submit" aria-label="Send message">
+                    <img src="../Icons/send.svg" alt="" width="24">
+                </button>
+            </form>
+        </section>
+
+        <section id="about-visit" aria-labelledby="visit-title">
+            <div id="about-visit-content">
+                <h2 id="visit-title">Find Umochi</h2>
+                <address>Denny Street, Tralee, Co. Kerry</address>
+                <div id="about-hours-card">
+                    <table id="about-hours">
+                        <caption>Opening hours</caption>
+                        <tbody>
+                            <tr><th scope="row">Mon – Thu</th><td>12:00 – 22:00</td></tr>
+                            <tr><th scope="row">Fri – Sat</th><td>12:00 – 23:00</td></tr>
+                            <tr><th scope="row">Sunday</th><td>13:00 – 21:00</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <a class="about-link" href="https://www.google.com/maps/search/?api=1&query=Denny+Street,+Tralee,+Co.+Kerry,+Ireland" target="_blank" rel="noopener">Get directions →</a>
+            </div>
+            <div id="about-map">
+                <iframe title="Map showing the Umochi restaurant location" src="https://www.google.com/maps?q=Denny+Street,+Tralee,+Co.+Kerry,+Ireland&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+        </section>
+    </main>
+
+    <site-footer root="../"></site-footer>
+
+    <button id="to-top" aria-label="Back to top">
+        <img src="../Icons/arrow-up.svg" alt="" width="24">
+    </button>
+
+    <script src="../Components/Header.js"></script>
+    <script src="../Components/Footer.js"></script>
+    <script src="../Scripts/hamburger-button.js"></script>
+    <script src="../Scripts/to-top.js"></script>
+</body>
+
+</html>

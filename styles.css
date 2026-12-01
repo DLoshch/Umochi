@@ -58,7 +58,7 @@ header, .slide, .card, .review, #about-us-card {
     border-radius: 1.25rem;
 }
 
-#menu-toggle, #to-top, .circle-icon, .about-badge, .eyebrow::before, #about-us-image::before {
+#menu-toggle, #to-top, .circle-icon, .about-badge, #about-us-image::before {
     aspect-ratio: 1/1;
     border-radius: 50%;
 }
@@ -518,16 +518,6 @@ footer h3 {
     justify-content: center;
     width: 100%;
     gap: 0.625rem;
-}
-
-.eyebrow {
-    gap: 0.5rem;
-}
-
-.eyebrow::before {
-    content: "";
-    width: 0.625rem;
-    background-color: var(--secondary-accent-color);
 }
 
 #about-us-content p {
@@ -1093,7 +1083,7 @@ footer h3 {
     color: rgb(0 0 0 / 0.7);
 }
 
-#checkout-button, #add-to-order, #place-order {
+#checkout-button, #add-to-order, #place-order, #send-message {
     padding: 0.875rem 1.5rem;
     border: none;
     border-radius: 100vmax;
@@ -1105,7 +1095,7 @@ footer h3 {
     transition: transform 0.2s ease;
 }
 
-#checkout-button:hover, #add-to-order:hover, #place-order:hover {
+#checkout-button:hover, #add-to-order:hover, #place-order:hover, #send-message:hover {
     transform: translateY(-0.125rem);
 }
 
@@ -1698,11 +1688,23 @@ body:has(#menu-summary[open]) {
     font-size: 1rem;
 }
 
-.field input::placeholder, #promo::placeholder {
+.field textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 0.875rem 1.25rem;
+    border: none;
+    border-radius: 1.5rem;
+    background-color: var(--primary-bg-color);
+    font: inherit;
+    font-size: 1rem;
+    resize: vertical;
+}
+
+.field input::placeholder, .field textarea::placeholder, #promo::placeholder {
     color: rgb(0 0 0 / 0.5);
 }
 
-.field input:focus-visible, #promo-apply:focus-visible, #place-order:focus-visible, #back-to-menu:focus-visible {
+.field input:focus-visible, .field textarea:focus-visible, #promo-apply:focus-visible, #place-order:focus-visible, #send-message:focus-visible, #back-to-menu:focus-visible {
     outline: 0.1875rem solid var(--primary-text-color);
     outline-offset: 0.1875rem;
 }
@@ -1852,4 +1854,357 @@ body:has(#menu-summary[open]) {
         position: sticky;
         top: 1rem;
     }
+}
+
+#about {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    width: var(--content-width);
+}
+
+#about-hero, #about-visit, #about-contact {
+    border-radius: 1.25rem;
+    background-color: var(--primary-color);
+}
+
+#about-hero, #about-visit, #about-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1.5rem;
+}
+
+#about-hero-content, #about-visit-content, #about-contact-intro, #contact-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+#about-hero h1 {
+    font-size: 2rem;
+    line-height: 1.1;
+}
+
+#about-visit h2, #about-contact h2 {
+    font-size: 1.75rem;
+    line-height: 1.1;
+}
+
+#about-hero p, #about-pillars p, #about-contact p, #about-visit address, #about-hours {
+    font-size: 1.0625rem;
+    line-height: 1.5;
+}
+
+#about-hero p {
+    max-width: 46ch;
+}
+
+#about-visit address {
+    font-style: normal;
+    font-weight: 700;
+}
+
+#about-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    justify-content: flex-end;
+    min-height: 28rem;
+    background-color: #000;
+    color: #fff;
+}
+
+#about-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(0deg, rgb(0 0 0 / 0.85) 0%, rgb(0 0 0 / 0.5) 50%, rgb(0 0 0 / 0) 85%);
+}
+
+#about-hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+#about-hero p {
+    color: rgb(255 255 255 / 0.9);
+}
+
+#about-hero .about-link {
+    color: #000;
+}
+
+#about-hero-image {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+}
+
+#about-hero-image picture, #about-map {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+
+#about-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 60%;
+}
+
+#about-pillars {
+    display: flex;
+    flex-direction: column;
+    padding: 0.5rem 1.5rem;
+    border-radius: 1.25rem;
+    background-color: var(--primary-color);
+    list-style: none;
+}
+
+#about-pillars li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1.25rem 0;
+}
+
+#about-pillars li + li {
+    border-top: 0.0625rem solid rgb(0 0 0 / 0.12);
+}
+
+#about-pillars h3 {
+    font-size: 1.5rem;
+    line-height: 1.1;
+}
+
+#about-pillars p {
+    color: rgb(0 0 0 / 0.7);
+}
+
+#about-hours-card {
+    padding: 1rem 1.25rem;
+    border-radius: 1rem;
+    background-color: var(--primary-bg-color);
+}
+
+#about-hours {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#about-hours caption {
+    margin-bottom: 0.5rem;
+    text-align: left;
+    font-weight: 700;
+}
+
+#about-hours th, #about-hours td {
+    padding: 0.5rem 0;
+    border-bottom: 0.0625rem solid rgb(0 0 0 / 0.12);
+    text-align: left;
+}
+
+#about-hours th {
+    padding-right: 1.5rem;
+    font-weight: 700;
+}
+
+#about-hours tr:last-child th, #about-hours tr:last-child td {
+    border-bottom: 0;
+}
+
+#about-contact {
+    overflow: hidden;
+    gap: 0;
+    padding: 0;
+}
+
+#about-contact-intro {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    justify-content: flex-start;
+    padding: 1.5rem;
+}
+
+#about-contact-intro::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: -1;
+    width: 100%;
+    height: 5rem;
+    background: url('Images/Patterns/seigaiha.svg') no-repeat left bottom / 20rem auto;
+    opacity: 0.15;
+    mask-image: radial-gradient(ellipse at bottom left, black 0%, transparent 70%);
+    pointer-events: none;
+}
+
+#contact-details {
+    margin-top: 0.75rem;
+    border-collapse: collapse;
+    font-size: 1.0625rem;
+}
+
+#contact-details th, #contact-details td {
+    padding: 0.375rem 0;
+    text-align: left;
+}
+
+#contact-details th {
+    padding-right: 1.5rem;
+    font-weight: 700;
+}
+
+#contact-form {
+    gap: 1rem;
+    padding: 1.5rem;
+    border-top: 0.0625rem solid rgb(0 0 0 / 0.12);
+}
+
+#send-message {
+    display: grid;
+    place-items: center;
+    align-self: flex-start;
+    width: 3.5rem;
+    height: 3.5rem;
+    padding: 0;
+}
+
+#about-visit .about-link {
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    text-decoration: underline;
+    text-decoration-thickness: 0.125rem;
+    text-underline-offset: 0.3125rem;
+}
+
+#about-visit .about-link:hover {
+    text-decoration: none;
+    transform: none;
+}
+
+#about-visit {
+    overflow: hidden;
+    gap: 0;
+    padding: 0;
+}
+
+#about-visit-content {
+    padding: 1.5rem;
+}
+
+#about-map {
+    min-height: 18rem;
+    overflow: hidden;
+}
+
+#about-map iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 18rem;
+    border: 0;
+}
+
+@media (min-width: 48em) {
+    #about-hero {
+        flex-direction: row;
+        gap: 2rem;
+        padding: 2rem;
+    }
+
+    #about-hero-content {
+        flex: 1;
+    }
+
+    #about-contact {
+        flex-direction: row;
+    }
+
+    #about-contact-intro {
+        flex: 0 0 38%;
+        padding: 2rem;
+    }
+
+    #about-contact-intro::after {
+        height: 9rem;
+    }
+
+    #contact-form {
+        flex: 1;
+        padding: 2rem;
+        border-top: 0;
+        border-left: 0.0625rem solid rgb(0 0 0 / 0.12);
+    }
+
+    #about-visit {
+        flex-direction: row;
+    }
+
+    #about-visit-content {
+        flex: 0 0 42%;
+        padding: 2rem;
+    }
+
+    #about-map {
+        flex: 1;
+        height: auto;
+    }
+
+    #about-hero h1 {
+        font-size: 2.75rem;
+    }
+
+    #about-hero::before {
+        background: linear-gradient(90deg, rgb(0 0 0 / 0.72) 0%, rgb(0 0 0 / 0.42) 40%, rgb(0 0 0 / 0) 70%);
+    }
+
+    #about-hero {
+        justify-content: flex-start;
+        align-items: flex-end;
+        min-height: 24rem;
+    }
+
+    #about-hero-content {
+        flex: 0 1 36rem;
+    }
+
+    #about-pillars {
+        padding: 0.5rem 2rem;
+    }
+
+    #about-pillars li {
+        flex-direction: row;
+        align-items: baseline;
+        gap: 2rem;
+        padding: 1.5rem 0;
+    }
+
+    #about-pillars h3 {
+        flex: 0 0 16rem;
+        font-size: 1.75rem;
+    }
+}
+
+
+
+
+
+
+
+
+/* Order item */
+.order-item{
+    background-color: var(--primary-bg-color);
+    border-radius: 0.4rem;
+    padding: 0.4rem;
+    display: flex;
 }

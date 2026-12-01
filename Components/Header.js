@@ -3,7 +3,7 @@ class SiteHeader extends HTMLElement {
         const root = this.getAttribute("root") ?? "";
         this.innerHTML = `
         <header>
-            <a id="logo">
+            <a id="logo" href="${root}index.html">
                 <img src="${root}Icons/logo.svg" alt="umochi logo" width="24">
                 <span>umochi</span>
             </a>

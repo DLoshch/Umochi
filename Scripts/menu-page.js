@@ -5,6 +5,7 @@ let searchBar = document.getElementById("search-bar");
 let categories = ["sushi", "ramen", "desserts", "drinks"];
 let summary = document.getElementById("menu-summary");
 let orderBar = document.getElementById("order-bar");
+let orderItems = document.getElementById("order-items");
 let closeButton = document.getElementById("order-close");
 
 let params = new URLSearchParams();
@@ -159,6 +160,33 @@ function setParams(){
     history.replaceState(null, "", "?" + params.toString());
     render();
 }
+
+function cartItemTemplate(cartItem){
+
+    data = products.find(function(product){
+        return product.name == cartItem.name;
+    });
+
+    return `
+    <div>
+    <img src="../Images/${data.images}">
+    <div>${data.name}</div>
+    `
+}
+
+function loadCartItems(){
+    getCart().forEach(function(item){
+        orderItems.innerHTML += cartItemTemplate(item);
+    })
+}
+
+products.forEach(function(product){
+    addToCart(product.name, 1);
+})
+
+saveCart();
+
+// loadCartItems();
 
 getParams();
 render();
