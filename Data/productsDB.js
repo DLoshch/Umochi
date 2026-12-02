@@ -6,7 +6,11 @@ const products = [
     "category": "sushi",
     "tags": [],
     "stock": 20,
-    "images": "Products/Sushi/classic-set.png"
+    "images": "Products/Sushi/classic-set",
+    "ingredients": ["Salmon", "Tuna", "Crab", "Avocado", "Cucumber", "Sushi rice", "Nori", "Sesame seeds"],
+    "allergens": ["fish", "crustaceans", "sesame", "soy"],
+    "rating": 4.8,
+    "reviews": 124
   },
   {
     "name": "Salmon Lovers Set",
@@ -15,7 +19,11 @@ const products = [
     "category": "sushi",
     "tags": [],
     "stock": 18,
-    "images": "Products/Sushi/salmon-lovers-set.png"
+    "images": "Products/Sushi/salmon-lovers-set",
+    "ingredients": ["Salmon", "Seared salmon", "Avocado", "Sushi rice", "Nori"],
+    "allergens": ["fish", "soy"],
+    "rating": 4.3,
+    "reviews": 275
   },
   {
     "name": "Spicy Set",
@@ -24,7 +32,11 @@ const products = [
     "category": "sushi",
     "tags": ["spicy"],
     "stock": 16,
-    "images": "Products/Sushi/spicy-set.png"
+    "images": "Products/Sushi/spicy-set",
+    "ingredients": ["Spicy tuna", "Spicy salmon", "Shrimp", "Spicy mayo", "Tempura batter", "Sushi rice", "Nori"],
+    "allergens": ["fish", "crustaceans", "eggs", "gluten", "soy"],
+    "rating": 5.0,
+    "reviews": 70
   },
   {
     "name": "Unagi Set",
@@ -33,7 +45,11 @@ const products = [
     "category": "sushi",
     "tags": [],
     "stock": 15,
-    "images": "Products/Sushi/unagi-set.png"
+    "images": "Products/Sushi/unagi-set",
+    "ingredients": ["Glazed eel", "Avocado", "Cream cheese", "Cucumber", "Eel sauce", "Sushi rice", "Nori"],
+    "allergens": ["fish", "milk", "gluten", "soy"],
+    "rating": 4.9,
+    "reviews": 302
   },
   {
     "name": "Baked Set",
@@ -42,7 +58,11 @@ const products = [
     "category": "sushi",
     "tags": ["spicy"],
     "stock": 14,
-    "images": "Products/Sushi/baked-set.png"
+    "images": "Products/Sushi/baked-set",
+    "ingredients": ["Baked rolls", "Creamy spicy topping", "Spring onion", "Eel sauce", "Sushi rice", "Nori", "Sesame seeds"],
+    "allergens": ["fish", "eggs", "gluten", "sesame", "soy"],
+    "rating": 4.5,
+    "reviews": 311
   },
   {
     "name": "Hosomaki Mix",
@@ -51,7 +71,11 @@ const products = [
     "category": "sushi",
     "tags": [],
     "stock": 22,
-    "images": "Products/Sushi/hosomaki-mix.png"
+    "images": "Products/Sushi/hosomaki-mix",
+    "ingredients": ["Cucumber", "Tuna", "Salmon", "Shrimp", "Sushi rice", "Nori"],
+    "allergens": ["fish", "crustaceans", "soy"],
+    "rating": 4.6,
+    "reviews": 269
   },
   {
     "name": "Teriyaki Chicken Set",
@@ -60,7 +84,11 @@ const products = [
     "category": "sushi",
     "tags": [],
     "stock": 15,
-    "images": "Products/Sushi/teriyaki-chicken-set.png"
+    "images": "Products/Sushi/teriyaki-chicken-set",
+    "ingredients": ["Teriyaki chicken", "Chicken katsu", "Avocado", "Mango", "Teriyaki sauce", "Breadcrumbs", "Sushi rice", "Nori"],
+    "allergens": ["gluten", "eggs", "soy"],
+    "rating": 4.8,
+    "reviews": 318
   },
   {
     "name": "Tropical Set",
@@ -69,7 +97,11 @@ const products = [
     "category": "sushi",
     "tags": [],
     "stock": 12,
-    "images": "Products/Sushi/tropical-set.png"
+    "images": "Products/Sushi/tropical-set",
+    "ingredients": ["Salmon", "Mango", "Cream cheese", "Cucumber", "Sushi rice", "Nori"],
+    "allergens": ["fish", "milk", "soy"],
+    "rating": 4.6,
+    "reviews": 19
   },
   {
     "name": "Seared Salmon Set",
@@ -78,7 +110,11 @@ const products = [
     "category": "sushi",
     "tags": [],
     "stock": 14,
-    "images": "Products/Sushi/seared-salmon-set.png"
+    "images": "Products/Sushi/seared-salmon-set",
+    "ingredients": ["Torched salmon", "Creamy sauce", "Seared salmon", "Spring onion", "Sushi rice", "Nori"],
+    "allergens": ["fish", "eggs", "soy"],
+    "rating": 4.7,
+    "reviews": 74
   },
   {
     "name": "Seared Beef Set",
@@ -87,7 +123,11 @@ const products = [
     "category": "sushi",
     "tags": [],
     "stock": 10,
-    "images": "Products/Sushi/seared-beef-set.png"
+    "images": "Products/Sushi/seared-beef-set",
+    "ingredients": ["Seared beef", "Crispy onion", "Asparagus", "Sushi rice", "Nori"],
+    "allergens": ["gluten", "soy"],
+    "rating": 4.4,
+    "reviews": 68
   },
   {
     "name": "Dragon & Tempura Set",
@@ -96,7 +136,11 @@ const products = [
     "category": "sushi",
     "tags": [],
     "stock": 10,
-    "images": "Products/Sushi/dragon-tempura-set.png"
+    "images": "Products/Sushi/dragon-tempura-set",
+    "ingredients": ["Eel", "Avocado", "Shrimp tempura", "Crunchy salmon", "Eel sauce", "Tempura batter", "Sushi rice", "Nori"],
+    "allergens": ["fish", "crustaceans", "eggs", "gluten", "soy"],
+    "rating": 4.6,
+    "reviews": 269
   },
   {
     "name": "Crunchy Tempura Set",
@@ -105,7 +149,11 @@ const products = [
     "category": "sushi",
     "tags": [],
     "stock": 10,
-    "images": "Products/Sushi/crunchy-tempura-set.png"
+    "images": "Products/Sushi/crunchy-tempura-set",
+    "ingredients": ["Glazed eel", "Shrimp tempura", "Crunchy salmon", "Eel sauce", "Tempura batter", "Sushi rice", "Nori"],
+    "allergens": ["fish", "crustaceans", "eggs", "gluten", "soy"],
+    "rating": 4.7,
+    "reviews": 125
   },
   {
     "name": "Tonkotsu Ramen",
@@ -114,7 +162,11 @@ const products = [
     "category": "ramen",
     "tags": [],
     "stock": 25,
-    "images": "Products/Ramen/tonkotsu-ramen.png"
+    "images": "Products/Ramen/tonkotsu-ramen",
+    "ingredients": ["Pork bone broth", "Wheat noodles", "Chashu pork", "Soft-boiled eggs", "Nori", "Spring onion"],
+    "allergens": ["gluten", "eggs", "soy"],
+    "rating": 4.5,
+    "reviews": 196
   },
   {
     "name": "Spicy Miso Ramen",
@@ -123,7 +175,11 @@ const products = [
     "category": "ramen",
     "tags": ["spicy"],
     "stock": 22,
-    "images": "Products/Ramen/spicy-miso-ramen.png"
+    "images": "Products/Ramen/spicy-miso-ramen",
+    "ingredients": ["Miso broth", "Wheat noodles", "Chilli oil", "Minced pork", "Sweetcorn", "Spring onion"],
+    "allergens": ["gluten", "soy"],
+    "rating": 5.0,
+    "reviews": 200
   },
   {
     "name": "Shoyu Chicken Ramen",
@@ -132,7 +188,11 @@ const products = [
     "category": "ramen",
     "tags": [],
     "stock": 24,
-    "images": "Products/Ramen/shoyu-chicken-ramen.png"
+    "images": "Products/Ramen/shoyu-chicken-ramen",
+    "ingredients": ["Soy broth", "Wheat noodles", "Sliced chicken", "Bamboo shoots", "Soft-boiled egg", "Nori"],
+    "allergens": ["gluten", "eggs", "soy"],
+    "rating": 4.8,
+    "reviews": 280
   },
   {
     "name": "Tantanmen",
@@ -141,7 +201,11 @@ const products = [
     "category": "ramen",
     "tags": ["spicy"],
     "stock": 18,
-    "images": "Products/Ramen/tantanmen.png"
+    "images": "Products/Ramen/tantanmen",
+    "ingredients": ["Sesame and chilli broth", "Wheat noodles", "Minced pork", "Bok choy", "Spring onion"],
+    "allergens": ["gluten", "sesame", "soy"],
+    "rating": 4.7,
+    "reviews": 192
   },
   {
     "name": "Veggie Miso Ramen",
@@ -150,7 +214,11 @@ const products = [
     "category": "ramen",
     "tags": ["vegetarian", "vegan"],
     "stock": 20,
-    "images": "Products/Ramen/veggie-miso-ramen.png"
+    "images": "Products/Ramen/veggie-miso-ramen",
+    "ingredients": ["Miso broth", "Wheat noodles", "Tofu", "Spinach", "Shiitake mushrooms", "Sweetcorn"],
+    "allergens": ["gluten", "soy"],
+    "rating": 4.3,
+    "reviews": 293
   },
   {
     "name": "Vegan Mushroom Ramen",
@@ -159,7 +227,11 @@ const products = [
     "category": "ramen",
     "tags": ["vegetarian", "vegan"],
     "stock": 16,
-    "images": "Products/Ramen/vegan-mushroom-ramen.png"
+    "images": "Products/Ramen/vegan-mushroom-ramen",
+    "ingredients": ["Shiitake broth", "Wheat noodles", "Mushrooms", "Tofu", "Spring onion"],
+    "allergens": ["gluten", "soy"],
+    "rating": 4.4,
+    "reviews": 252
   },
   {
     "name": "Strawberry Daifuku",
@@ -168,7 +240,11 @@ const products = [
     "category": "desserts",
     "tags": ["vegetarian", "vegan", "gluten-free"],
     "stock": 24,
-    "images": "Products/Desserts/strawberry-daifuku.png"
+    "images": "Products/Desserts/strawberry-daifuku",
+    "ingredients": ["Rice cake", "Sweet bean paste", "Strawberry"],
+    "allergens": [],
+    "rating": 4.3,
+    "reviews": 313
   },
   {
     "name": "Mitarashi Dango",
@@ -177,7 +253,11 @@ const products = [
     "category": "desserts",
     "tags": ["vegetarian", "vegan"],
     "stock": 30,
-    "images": "Products/Desserts/mitarashi-dango.png"
+    "images": "Products/Desserts/mitarashi-dango",
+    "ingredients": ["Rice dumplings", "Soy sauce", "Sugar"],
+    "allergens": ["gluten", "soy"],
+    "rating": 4.4,
+    "reviews": 206
   },
   {
     "name": "Soufflé Pancakes",
@@ -186,7 +266,11 @@ const products = [
     "category": "desserts",
     "tags": ["vegetarian"],
     "stock": 16,
-    "images": "Products/Desserts/souffle-pancakes.png"
+    "images": "Products/Desserts/souffle-pancakes",
+    "ingredients": ["Eggs", "Wheat flour", "Milk", "Butter", "Sugar", "Maple syrup"],
+    "allergens": ["gluten", "eggs", "milk"],
+    "rating": 4.5,
+    "reviews": 234
   },
   {
     "name": "Matcha Roll Cake",
@@ -195,7 +279,11 @@ const products = [
     "category": "desserts",
     "tags": ["vegetarian"],
     "stock": 18,
-    "images": "Products/Desserts/matcha-roll-cake.png"
+    "images": "Products/Desserts/matcha-roll-cake",
+    "ingredients": ["Sponge", "Matcha cream", "Eggs", "Wheat flour", "Sugar"],
+    "allergens": ["gluten", "eggs", "milk"],
+    "rating": 4.3,
+    "reviews": 317
   },
   {
     "name": "Matcha Parfait",
@@ -204,7 +292,11 @@ const products = [
     "category": "desserts",
     "tags": ["vegetarian"],
     "stock": 14,
-    "images": "Products/Desserts/matcha-parfait.png"
+    "images": "Products/Desserts/matcha-parfait",
+    "ingredients": ["Matcha ice cream", "Red bean", "Whipped cream", "Mochi"],
+    "allergens": ["milk"],
+    "rating": 4.6,
+    "reviews": 77
   },
   {
     "name": "Coconut Mango Pudding",
@@ -213,7 +305,11 @@ const products = [
     "category": "desserts",
     "tags": ["vegetarian", "gluten-free"],
     "stock": 20,
-    "images": "Products/Desserts/coconut-mango-pudding.png"
+    "images": "Products/Desserts/coconut-mango-pudding",
+    "ingredients": ["Coconut milk", "Milk", "Mango", "Sugar"],
+    "allergens": ["milk"],
+    "rating": 4.5,
+    "reviews": 269
   },
   {
     "name": "Caramel Purin",
@@ -222,7 +318,11 @@ const products = [
     "category": "desserts",
     "tags": ["vegetarian", "gluten-free"],
     "stock": 22,
-    "images": "Products/Desserts/caramel-purin.png"
+    "images": "Products/Desserts/caramel-purin",
+    "ingredients": ["Eggs", "Milk", "Sugar", "Caramel sauce"],
+    "allergens": ["eggs", "milk"],
+    "rating": 4.5,
+    "reviews": 286
   },
   {
     "name": "Yuzu Jelly Cup",
@@ -231,7 +331,11 @@ const products = [
     "category": "desserts",
     "tags": ["vegetarian", "vegan", "gluten-free"],
     "stock": 26,
-    "images": "Products/Desserts/yuzu-jelly-cup.png"
+    "images": "Products/Desserts/yuzu-jelly-cup",
+    "ingredients": ["Yuzu juice", "Orange", "Yuzu peel", "Sugar", "Agar"],
+    "allergens": [],
+    "rating": 4.4,
+    "reviews": 233
   },
   {
     "name": "Green Tea",
@@ -240,7 +344,11 @@ const products = [
     "category": "drinks",
     "tags": ["vegetarian", "vegan", "gluten-free"],
     "stock": 60,
-    "images": "Products/Drinks/green-tea.png"
+    "images": "Products/Drinks/green-tea",
+    "ingredients": ["Japanese green tea", "Water"],
+    "allergens": [],
+    "rating": 4.7,
+    "reviews": 263
   },
   {
     "name": "Matcha Latte",
@@ -249,7 +357,11 @@ const products = [
     "category": "drinks",
     "tags": ["vegetarian", "gluten-free"],
     "stock": 35,
-    "images": "Products/Drinks/matcha-latte.png"
+    "images": "Products/Drinks/matcha-latte",
+    "ingredients": ["Matcha", "Milk", "Sugar"],
+    "allergens": ["milk"],
+    "rating": 4.6,
+    "reviews": 30
   },
   {
     "name": "Ramune",
@@ -258,7 +370,11 @@ const products = [
     "category": "drinks",
     "tags": ["vegetarian", "vegan", "gluten-free"],
     "stock": 40,
-    "images": "Products/Drinks/ramune.png"
+    "images": "Products/Drinks/ramune",
+    "ingredients": ["Carbonated water", "Sugar", "Lemon-lime flavouring", "Citric acid"],
+    "allergens": [],
+    "rating": 4.7,
+    "reviews": 84
   },
   {
     "name": "Iced Jasmine Tea",
@@ -267,7 +383,11 @@ const products = [
     "category": "drinks",
     "tags": ["vegetarian", "vegan", "gluten-free"],
     "stock": 38,
-    "images": "Products/Drinks/iced-jasmine-tea.png"
+    "images": "Products/Drinks/iced-jasmine-tea",
+    "ingredients": ["Jasmine tea", "Water", "Sugar"],
+    "allergens": [],
+    "rating": 4.9,
+    "reviews": 285
   },
   {
     "name": "Yuzu Lemonade",
@@ -276,7 +396,11 @@ const products = [
     "category": "drinks",
     "tags": ["vegetarian", "vegan", "gluten-free"],
     "stock": 30,
-    "images": "Products/Drinks/yuzu-lemonade.png"
+    "images": "Products/Drinks/yuzu-lemonade",
+    "ingredients": ["Yuzu juice", "Lemon juice", "Sugar", "Sparkling water"],
+    "allergens": [],
+    "rating": 4.9,
+    "reviews": 70
   },
   {
     "name": "Spicy Ginger Soda",
@@ -285,7 +409,11 @@ const products = [
     "category": "drinks",
     "tags": ["vegetarian", "vegan", "gluten-free", "spicy"],
     "stock": 25,
-    "images": "Products/Drinks/spicy-ginger-soda.png"
+    "images": "Products/Drinks/spicy-ginger-soda",
+    "ingredients": ["Fresh ginger", "Chilli", "Sugar", "Sparkling water"],
+    "allergens": [],
+    "rating": 4.8,
+    "reviews": 237
   },
   {
     "name": "Peach Oolong Tea",
@@ -294,7 +422,11 @@ const products = [
     "category": "drinks",
     "tags": ["vegetarian", "vegan", "gluten-free"],
     "stock": 32,
-    "images": "Products/Drinks/peach-oolong-tea.png"
+    "images": "Products/Drinks/peach-oolong-tea",
+    "ingredients": ["Oolong tea", "White peach", "Sugar"],
+    "allergens": [],
+    "rating": 4.6,
+    "reviews": 264
   },
   {
     "name": "Hojicha Cold Brew",
@@ -303,7 +435,11 @@ const products = [
     "category": "drinks",
     "tags": ["vegetarian", "vegan", "gluten-free"],
     "stock": 34,
-    "images": "Products/Drinks/hojicha-cold-brew.png"
+    "images": "Products/Drinks/hojicha-cold-brew",
+    "ingredients": ["Roasted green tea", "Water"],
+    "allergens": [],
+    "rating": 4.9,
+    "reviews": 80
   },
   {
     "name": "Plum Soda",
@@ -312,7 +448,11 @@ const products = [
     "category": "drinks",
     "tags": ["vegetarian", "vegan", "gluten-free"],
     "stock": 36,
-    "images": "Products/Drinks/plum-soda.png"
+    "images": "Products/Drinks/plum-soda",
+    "ingredients": ["Ume plum", "Sugar", "Sparkling water"],
+    "allergens": [],
+    "rating": 4.7,
+    "reviews": 251
   },
   {
     "name": "Lychee Soda",
@@ -321,7 +461,11 @@ const products = [
     "category": "drinks",
     "tags": ["vegetarian", "vegan", "gluten-free"],
     "stock": 40,
-    "images": "Products/Drinks/lychee-soda.png"
+    "images": "Products/Drinks/lychee-soda",
+    "ingredients": ["Lychee", "Sugar", "Sparkling water"],
+    "allergens": [],
+    "rating": 4.7,
+    "reviews": 297
   },
   {
     "name": "Melon Soda",
@@ -330,7 +474,11 @@ const products = [
     "category": "drinks",
     "tags": ["vegetarian", "vegan", "gluten-free"],
     "stock": 38,
-    "images": "Products/Drinks/melon-soda.png"
+    "images": "Products/Drinks/melon-soda",
+    "ingredients": ["Melon flavouring", "Sugar", "Sparkling water"],
+    "allergens": [],
+    "rating": 4.4,
+    "reviews": 223
   },
   {
     "name": "Edamame",
@@ -339,7 +487,11 @@ const products = [
     "category": "starters",
     "tags": ["vegetarian", "vegan", "gluten-free"],
     "stock": 30,
-    "images": "Products/Starters/edamame.png"
+    "images": "Products/Starters/edamame",
+    "ingredients": ["Young soybeans", "Sea salt"],
+    "allergens": ["soy"],
+    "rating": 4.7,
+    "reviews": 175
   },
   {
     "name": "Chicken Karaage",
@@ -348,7 +500,11 @@ const products = [
     "category": "starters",
     "tags": [],
     "stock": 24,
-    "images": "Products/Starters/chicken-karaage.png"
+    "images": "Products/Starters/chicken-karaage",
+    "ingredients": ["Chicken thigh", "Potato starch", "Soy sauce", "Ginger", "Garlic", "Japanese mayo", "Lemon"],
+    "allergens": ["gluten", "soy", "eggs"],
+    "rating": 4.6,
+    "reviews": 274
   },
   {
     "name": "Takoyaki",
@@ -357,7 +513,11 @@ const products = [
     "category": "starters",
     "tags": [],
     "stock": 20,
-    "images": "Products/Starters/takoyaki.png"
+    "images": "Products/Starters/takoyaki",
+    "ingredients": ["Octopus", "Wheat batter", "Takoyaki sauce", "Japanese mayo", "Bonito flakes", "Nori"],
+    "allergens": ["molluscs", "gluten", "eggs", "fish", "soy"],
+    "rating": 4.8,
+    "reviews": 223
   },
   {
     "name": "Agedashi Tofu",
@@ -366,7 +526,11 @@ const products = [
     "category": "starters",
     "tags": [],
     "stock": 22,
-    "images": "Products/Starters/agedashi-tofu.png"
+    "images": "Products/Starters/agedashi-tofu",
+    "ingredients": ["Tofu", "Potato starch", "Dashi broth", "Daikon", "Spring onion", "Bonito flakes", "Soy sauce"],
+    "allergens": ["soy", "fish", "gluten"],
+    "rating": 4.5,
+    "reviews": 168
   },
   {
     "name": "Miso Soup",
@@ -375,7 +539,11 @@ const products = [
     "category": "starters",
     "tags": [],
     "stock": 40,
-    "images": "Products/Starters/miso-soup.png"
+    "images": "Products/Starters/miso-soup",
+    "ingredients": ["Miso", "Dashi broth", "Tofu", "Wakame seaweed", "Spring onion"],
+    "allergens": ["soy", "fish"],
+    "rating": 4.9,
+    "reviews": 22
   },
   {
     "name": "Wakame Salad",
@@ -384,7 +552,11 @@ const products = [
     "category": "starters",
     "tags": ["vegetarian", "vegan"],
     "stock": 26,
-    "images": "Products/Starters/wakame-salad.png"
+    "images": "Products/Starters/wakame-salad",
+    "ingredients": ["Wakame seaweed", "Sesame seeds", "Sesame oil", "Soy sauce", "Chilli"],
+    "allergens": ["sesame", "soy", "gluten"],
+    "rating": 4.2,
+    "reviews": 252
   },
   {
     "name": "Shrimp Tempura",
@@ -393,6 +565,10 @@ const products = [
     "category": "starters",
     "tags": [],
     "stock": 18,
-    "images": "Products/Starters/shrimp-tempura.png"
+    "images": "Products/Starters/shrimp-tempura",
+    "ingredients": ["Shrimp", "Tempura batter", "Tentsuyu sauce", "Daikon"],
+    "allergens": ["crustaceans", "gluten", "eggs", "soy", "fish"],
+    "rating": 4.8,
+    "reviews": 268
   }
 ]

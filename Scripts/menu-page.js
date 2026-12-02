@@ -7,6 +7,10 @@ let summary = document.getElementById("menu-summary");
 let orderBar = document.getElementById("order-bar");
 let orderItems = document.getElementById("order-items");
 let closeButton = document.getElementById("order-close");
+let clearButton = document.getElementById("order-clear");
+let subtotalPrice = document.getElementById("subtotal-price");
+let orderBarLabel = document.getElementById("order-bar-label");
+let orderBarTotal = document.getElementById("order-bar-total");
 
 let params = new URLSearchParams();
 let state = {
@@ -20,7 +24,7 @@ function getParams(){
     params = new URLSearchParams(window.location.search);
     state.category = params.get("category") ?? "all";
     const rawFilter = params.get("filter");
-    state.filters = rawFilter ? rawFilter.split(",").filter(Boolean) : [];
+    state.filters = rawFilter ? rawFilter.split(",") : [];
     state.search = params.get("search") ?? "";
     searchBar.value = state.search;
     render()
@@ -29,12 +33,11 @@ function getParams(){
 
 function filterFunc(product) {
     const matchesCategory =
-        state.category === "all" || state.category === product.category;
+        state.category == "all" || state.category == product.category;
 
-    const productTags = Array.isArray(product.tags) ? product.tags : [];
-    const matchesFilters = state.filters.every((filter) =>
-        productTags.includes(filter)
-    );
+    const matchesFilters = state.filters.every(function(filter){
+        return product.tags.includes(filter);
+    });
 
     const searchText = state.search.toLowerCase().trim();
     const productText = (product.name + " " + product.description).toLowerCase();
@@ -45,12 +48,12 @@ function filterFunc(product) {
 
 
 function productTemplate(product){
-  return `
+    return `
     <div class="menu-item">
         <div class="menu-item-media">
             <picture>
-            <source srcset="../Images/${product.images.replace(/\.[^.]+$/, "")}.webp" type="image/webp">
-            <img src="../Images/${product.images}" alt="${product.name}" loading="lazy">
+            <source srcset="../Images/${product.images}.webp" type="image/webp">
+            <img src="../Images/${product.images}.png" alt="${product.name}" loading="lazy">
             </picture>
         </div>
         <div class="menu-item-info">
@@ -59,31 +62,31 @@ function productTemplate(product){
         </div>
         <div class="menu-item-actions">
             <span>€${product.price.toFixed(2)}</span>
-            <button class="add-button" type="button" aria-label="Add ${product.name} to order">
+            <button class="add-button" type="button" data-name="${product.name}" aria-label="Add ${product.name} to order">
             <img src="../Icons/plus.svg" alt="" width="16">
             </button>
         </div>
     </div>
-  `
+    `
 }
 
 
 function sectionTemplate(category, items){
-  return `
+    return `
     <section class="menu-section">
         <h2>${category}</h2>
         <div class="menu-section-items">
             ${items.map(productTemplate).join("")}
         </div>
     </section>
-  `
+    `
 }
 
 
 function buttonTemplate(button){
-  `
+    `
     <button class="category-button" data-category="all">All</button>
-  `
+    `
 }
 
 
@@ -94,7 +97,7 @@ function render(){
 
     menuItems.innerHTML = categories.map(function(category){
         const items = visible.filter(function(product){
-            return product.category === category;
+            return product.category == category;
         });
         return items.length ? sectionTemplate(category, items) : "";
     }).join("")
@@ -103,7 +106,7 @@ function render(){
 
 function setChecked(){
     categoryInputs.forEach(function(input){
-        input.checked = input.value === state.category;
+        input.checked = input.value == state.category;
     });
     filterInputs.forEach(function(input){
         input.checked = state.filters.includes(input.value);
@@ -122,9 +125,9 @@ categoryInputs.forEach(function (input) {
 filterInputs.forEach(function (input) {
     input.addEventListener("change", function () {
         const index = state.filters.indexOf(input.value);
-        if (input.checked && index === -1) {
+        if (input.checked && index == -1) {
             state.filters.push(input.value);
-        } else if (!input.checked && index !== -1) {
+        } else if (!input.checked && index != -1) {
             state.filters.splice(index, 1);
         }
         setParams();
@@ -161,40 +164,51 @@ function setParams(){
     render();
 }
 
-function cartItemTemplate(cartItem){
+function renderCart(){
+    let count = 0;
+    let total = 0;
 
-    const data = products.find(function(product){
-        return product.name == cartItem.name;
-    });
+    orderItems.innerHTML = cart.map(function(item){
+        const data = products.find(function(product){
+            return product.name == item.name;
+        });
+        count += item.quantity;
+        total += data.price * item.quantity;
+        return cartItemTemplate(item, data);
+    }).join("");
 
-    return `
-    <div class="order-item">
-        <picture>
-            <source srcset="../Images/${data.images.replace(/\.[^.]+$/, "")}.webp" type="image/webp">
-            <img src="../Images/${data.images}" alt="">
-        </picture>
-        <div class="order-item-data">
-            <span class="order-item-name">${data.name}</span>
-            <span class="order-item-price">${cartItem.quantity} × €${data.price.toFixed(2)}</span>
-        </div>
-        <span class="order-item-total">€${(data.price * cartItem.quantity).toFixed(2)}</span>
-    </div>
-    `
+    clearButton.hidden = cart.length == 0;
+    subtotalPrice.textContent = "€" + total.toFixed(2);
+    orderBarTotal.textContent = "€" + total.toFixed(2);
+    orderBarLabel.textContent = "View order · " + count + (count == 1 ? " item" : " items");
 }
 
-function loadCartItems(){
-    getCart().forEach(function(item){
-        orderItems.innerHTML += cartItemTemplate(item);
-    })
-}
 
-products.forEach(function(product){
-    addToCart(product.name, 1);
-})
+menuItems.addEventListener("click", function (event) {
+    const button = event.target.closest(".add-button");
+    if (!button) return;
+    addToCart(button.dataset.name, 1);
+    saveCart();
+    showToast(button.dataset.name, 1, 0);
+    renderCart();
+});
 
-saveCart();
 
-// loadCartItems();
+clearButton.addEventListener("click", function () {
+    clearCart();
+    saveCart();
+    renderCart();
+});
+
+
+orderItems.addEventListener("click", function (event) {
+    const button = event.target.closest("[data-change]");
+    if (!button) return;
+    changeQuantity(button.dataset.name, Number(button.dataset.change));
+    saveCart();
+    renderCart();
+});
 
 getParams();
 render();
+renderCart();

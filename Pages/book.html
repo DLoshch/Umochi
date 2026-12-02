@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Umochi - Book a table</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+    <site-header root="../"></site-header>
+
+    <main id="book">
+        <h1 id="book-title">Book a table</h1>
+        <p id="book-intro">Tell us when you are coming and what you need, we will confirm by email.</p>
+
+        <form id="book-form" action="#" method="post" enctype="multipart/form-data">
+            <input type="hidden" name="source" value="website-booking">
+
+            <details class="book-group" open>
+                <summary>Your details</summary>
+                <div class="book-fields">
+                    <div class="field">
+                        <label for="book-name">Name</label>
+                        <input type="text" id="book-name" name="name" maxlength="20" autocomplete="name" required placeholder="John Doe">
+                    </div>
+                    <div class="field">
+                        <label for="book-email">Email</label>
+                        <input type="email" id="book-email" name="email" autocomplete="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="field">
+                        <label for="book-phone">Phone</label>
+                        <input type="tel" id="book-phone" name="phone" autocomplete="tel" required placeholder="085 123 4567">
+                    </div>
+                    <div class="field">
+                        <label for="book-password">Booking password</label>
+                        <input type="password" id="book-password" name="password" maxlength="10" autocomplete="new-password" placeholder="To change or cancel later">
+                    </div>
+                    <div class="field">
+                        <label for="book-link">Link</label>
+                        <input type="url" id="book-link" name="link" placeholder="https://example.com">
+                    </div>
+                </div>
+            </details>
+
+            <details class="book-group" open>
+                <summary>Your table</summary>
+                <div class="book-fields">
+                    <div class="field">
+                        <label for="book-date">Date</label>
+                        <input type="date" id="book-date" name="date" required>
+                    </div>
+                    <div class="field">
+                        <label for="book-time">Time</label>
+                        <input type="time" id="book-time" name="time" min="12:00" max="21:00" step="900" value="19:30" required>
+                    </div>
+                    <div class="field">
+                        <label for="book-guests">Guests</label>
+                        <input type="number" id="book-guests" name="guests" min="1" max="12" value="2">
+                    </div>
+                    <div class="field">
+                        <label for="book-area">Seating area</label>
+                        <select id="book-area" name="area">
+                            <optgroup label="Inside">
+                                <option value="hall" selected>Main hall</option>
+                                <option value="bar">Sushi bar</option>
+                            </optgroup>
+                            <optgroup label="Outside">
+                                <option value="terrace">Terrace</option>
+                                <option value="garden">Garden</option>
+                            </optgroup>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="book-occasion">Occasion</label>
+                        <input type="text" id="book-occasion" name="occasion" list="book-occasions" placeholder="Choose or type">
+                        <datalist id="book-occasions">
+                            <option value="Birthday">
+                            <option value="Anniversary">
+                            <option value="Business dinner">
+                            <option value="Date night">
+                        </datalist>
+                    </div>
+                    <div class="field field-wide">
+                        <label for="book-starters">Pre-order starters</label>
+                        <select id="book-starters" name="starters" multiple size="4">
+                            <option value="edamame">Edamame</option>
+                            <option value="gyoza" selected>Gyoza</option>
+                            <option value="miso-soup">Miso soup</option>
+                            <option value="karaage">Karaage</option>
+                        </select>
+                    </div>
+                    <fieldset class="checkout-options">
+                        <legend>Atmosphere</legend>
+                        <label class="option">
+                            <input type="radio" name="atmosphere" value="quiet" checked>
+                            <span>Quiet</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="atmosphere" value="lively">
+                            <span>Lively</span>
+                        </label>
+                    </fieldset>
+                    <fieldset class="checkout-options">
+                        <legend>Extras</legend>
+                        <label class="option">
+                            <input type="checkbox" name="extras" value="high-chair">
+                            <span>High chair</span>
+                        </label>
+                        <label class="option">
+                            <input type="checkbox" name="extras" value="wheelchair-access">
+                            <span>Wheelchair access</span>
+                        </label>
+                        <label class="option">
+                            <input type="checkbox" name="extras" value="birthday-dessert">
+                            <span>Birthday dessert</span>
+                        </label>
+                    </fieldset>
+                </div>
+            </details>
+
+            <details class="book-group">
+                <summary>Private events (optional)</summary>
+                <div class="book-fields book-fields-event">
+                    <div class="field">
+                        <label for="book-month">Event month</label>
+                        <input type="month" id="book-month" name="month">
+                    </div>
+                    <div class="field">
+                        <label for="book-week">Event week</label>
+                        <input type="week" id="book-week" name="week">
+                    </div>
+                    <div class="field">
+                        <label for="book-alternative">Alternative date and time</label>
+                        <input type="datetime-local" id="book-alternative" name="alternative">
+                    </div>
+                    <div class="field field-wide">
+                        <label for="book-budget">Budget per person</label>
+                        <div class="range-row">
+                            <input type="range" id="book-budget" name="budget" min="15" max="80" step="5" value="35">
+                            <output id="book-budget-output" for="book-budget">€35</output>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="book-colour">Napkin colour</label>
+                        <input type="color" id="book-colour" name="colour" value="#ee5a55">
+                    </div>
+                    <div class="field field-wide">
+                        <label for="book-dish">Find a dish to pre-order</label>
+                        <input type="search" id="book-dish" name="dish" placeholder="Search the menu">
+                    </div>
+                    <div class="field field-wide">
+                        <label for="book-notes">Notes</label>
+                        <textarea id="book-notes" name="notes" rows="5" cols="60" maxlength="300" placeholder="Allergies, celebrations, anything we should know"></textarea>
+                    </div>
+                    <div class="field field-wide">
+                        <label for="book-guest-list">Guest list</label>
+                        <input type="file" id="book-guest-list" name="guest-list" accept=".pdf,.txt,.csv">
+                    </div>
+                </div>
+            </details>
+
+            <div id="book-actions">
+                <input id="book-help" type="button" value="Need help?">
+                <input id="book-submit" type="submit" value="Book table">
+                <input id="book-reset" type="reset" value="Reset">
+                <input id="book-send" type="image" src="../Icons/send.svg" alt="Send request" width="24" height="24">
+            </div>
+        </form>
+    </main>
+
+    <site-footer root="../"></site-footer>
+
+    <button id="to-top" aria-label="Back to top">
+        <img src="../Icons/arrow-up.svg" alt="" width="24">
+    </button>
+
+    <script src="../Components/Header.js"></script>
+    <script src="../Components/Footer.js"></script>
+    <script src="../Scripts/hamburger-button.js"></script>
+    <script src="../Scripts/to-top.js"></script>
+    <script src="../Data/productsDB.js"></script>
+    <script src="../Scripts/cart-data.js"></script>
+    <script src="../Scripts/mini-basket.js"></script>
+    <script src="../Scripts/toast.js"></script>
+    <script src="../Scripts/book-page.js"></script>
+</body>
+
+</html>

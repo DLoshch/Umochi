@@ -14,165 +14,167 @@
 <body>
     <site-header></site-header>
 
-    <section id="offers-section">
-        <h2 class="visually-hidden">Special offers</h2>
-        <div id="offers-wrapper">
-            <div id="offers-scroller">
-                <div class="slide">
+    <main>
+        <section id="offers-section">
+            <h2 class="visually-hidden">Special offers</h2>
+            <div id="offers-wrapper">
+                <div id="offers-scroller">
+                    <div class="slide">
+                        <picture>
+                            <source media="(min-width: 48em)" srcset="Images/Offers/SpecialOffer3.webp" type="image/webp">
+                            <source media="(min-width: 48em)" srcset="Images/Offers/SpecialOffer3.png" type="image/png">
+                            <source srcset="Images/Offers/SpecialOffer3-Mobile.webp" type="image/webp">
+                            <img src="Images/Offers/SpecialOffer3-Mobile.png" alt="Special offer: Dessert Set. Mochi, dorayaki and a drink at a special price.">
+                        </picture>
+                    </div>
+                    <div class="slide">
+                        <picture>
+                            <source media="(min-width: 48em)" srcset="Images/Offers/SpecialOffer2.webp" type="image/webp">
+                            <source media="(min-width: 48em)" srcset="Images/Offers/SpecialOffer2.png" type="image/png">
+                            <source srcset="Images/Offers/SpecialOffer2-Mobile.webp" type="image/webp">
+                            <img src="Images/Offers/SpecialOffer2-Mobile.png" alt="Special offer: Ramen Combo. Any ramen and a drink for a special price.">
+                        </picture>
+                    </div>
+                    <div class="slide">
+                        <picture>
+                            <source media="(min-width: 48em)" srcset="Images/Offers/SpecialOffer1.webp" type="image/webp">
+                            <source media="(min-width: 48em)" srcset="Images/Offers/SpecialOffer1.png" type="image/png">
+                            <source srcset="Images/Offers/SpecialOffer1-Mobile.webp" type="image/webp">
+                            <img src="Images/Offers/SpecialOffer1-Mobile.png" alt="Special offer: Sushi Combo. 12 pieces of our best rolls at a special price.">
+                        </picture>
+                    </div>
+                </div>
+
+                <div id="scroll-points"></div>
+            </div>
+        </section>
+
+        <section id="popular-products">
+            <div class="section-title">
+                <h1>Popular</h1>
+                <img src="Icons/hot.svg" alt="umochi logo" width="36">
+            </div>
+            <div class="bento-grid">
+                <a class="card card-large" href="Pages/menu.html?category=sushi">
                     <picture>
-                        <source media="(min-width: 48em)" srcset="Images/Offers/SpecialOffer3.webp" type="image/webp">
-                        <source media="(min-width: 48em)" srcset="Images/Offers/SpecialOffer3.png" type="image/png">
-                        <source srcset="Images/Offers/SpecialOffer3-Mobile.webp" type="image/webp">
-                        <img src="Images/Offers/SpecialOffer3-Mobile.png" alt="Special offer: Dessert Set. Mochi, dorayaki and a drink at a special price.">
+                        <source srcset="Images/Categories/Sushi&Rolls.webp" type="image/webp">
+                        <img class="card-img" src="Images/Categories/Sushi&Rolls.png" alt="">
                     </picture>
-                </div>
-                <div class="slide">
+                    <h2>Sushi & Rolls</h2>
+                    <div class="circle-icon">
+                        <img src="Icons/arrow.svg" alt="arrow right" width="16">
+                    </div>
+                </a>
+
+                <a class="card card-top-right" href="Pages/menu.html?category=starters">
                     <picture>
-                        <source media="(min-width: 48em)" srcset="Images/Offers/SpecialOffer2.webp" type="image/webp">
-                        <source media="(min-width: 48em)" srcset="Images/Offers/SpecialOffer2.png" type="image/png">
-                        <source srcset="Images/Offers/SpecialOffer2-Mobile.webp" type="image/webp">
-                        <img src="Images/Offers/SpecialOffer2-Mobile.png" alt="Special offer: Ramen Combo. Any ramen and a drink for a special price.">
+                        <source srcset="Images/Categories/Starters.webp" type="image/webp">
+                        <img class="card-img" src="Images/Categories/Starters.png" alt="">
                     </picture>
-                </div>
-                <div class="slide">
+                    <h2>Starters</h2>
+                    <div class="circle-icon">
+                        <img src="Icons/arrow.svg" alt="arrow right" width="16">
+                    </div>
+                </a>
+
+                <a class="card card-bottom-left" href="Pages/menu.html?category=drinks">
                     <picture>
-                        <source media="(min-width: 48em)" srcset="Images/Offers/SpecialOffer1.webp" type="image/webp">
-                        <source media="(min-width: 48em)" srcset="Images/Offers/SpecialOffer1.png" type="image/png">
-                        <source srcset="Images/Offers/SpecialOffer1-Mobile.webp" type="image/webp">
-                        <img src="Images/Offers/SpecialOffer1-Mobile.png" alt="Special offer: Sushi Combo. 12 pieces of our best rolls at a special price.">
+                        <source srcset="Images/Categories/Drinks.webp" type="image/webp">
+                        <img class="card-img" src="Images/Categories/Drinks.png" alt="">
                     </picture>
-                </div>
+                    <h2>Drinks</h2>
+                    <div class="circle-icon">
+                        <img src="Icons/arrow.svg" alt="arrow right" width="16">
+                    </div>
+                </a>
+
+                <a class="card card-bottom-mid" href="Pages/menu.html?category=desserts">
+                    <picture>
+                        <source srcset="Images/Categories/Desserts.webp" type="image/webp">
+                        <img class="card-img" src="Images/Categories/Desserts.png" alt="">
+                    </picture>
+                    <h2>Desserts</h2>
+                    <div class="circle-icon">
+                        <img src="Icons/arrow.svg" alt="arrow right" width="16">
+                    </div>
+                </a>
+
+                <a class="card card-tall-right" href="Pages/menu.html?category=ramen">
+                    <picture>
+                        <source srcset="Images/Categories/Ramen&Wok.webp" type="image/webp">
+                        <img class="card-img" src="Images/Categories/Ramen&Wok.png" alt="">
+                    </picture>
+                    <h2>Ramen & Wok</h2>
+                    <div class="circle-icon">
+                        <img src="Icons/arrow.svg" alt="arrow right" width="16">
+                    </div>
+                </a>
             </div>
 
-            <div id="scroll-points"></div>
-        </div>
-    </section>
+            <a class="set-builder-banner" href="Pages/menu.html">
+                <div class="banner-content">
+                    <h3>Build Your Own Set</h3>
+                    <p>Pick your favorite rolls, nigiri, and sides to create a custom box.</p>
+                </div>
+                <span class="builder-btn">Start building →</span>
+            </a>
+        </section>
 
-    <section id="popular-products">
-        <div class="section-title">
-            <h1>Popular</h1>
-            <img src="Icons/hot.svg" alt="umochi logo" width="36">
-        </div>
-        <div class="bento-grid">
-            <div class="card card-large">
-                <picture>
-                    <source srcset="Images/Categories/Sushi&Rolls.webp" type="image/webp">
-                    <img class="card-img" src="Images/Categories/Sushi&Rolls.png" alt="">
-                </picture>
-                <h2>Sushi & Rolls</h2>
-                <div class="circle-icon">
-                    <img src="Icons/arrow.svg" alt="arrow right" width="16">
+        <section id="about-us">
+            <div class="section-title">
+                <h1>About Us</h1>
+            </div>
+            <div class="reviews-list">
+                <div class="review">
+                    <div class="rating">
+                        <img src="Icons/star.svg" alt="star" width="16">
+                        <img src="Icons/star.svg" alt="star" width="16">
+                        <img src="Icons/star.svg" alt="star" width="16">
+                        <img src="Icons/star.svg" alt="star" width="16">
+                        <img src="Icons/star.svg" alt="star" width="16">
+                    </div>
+                    <p class="review-text">Great food and excellent service!</p>
+                    <h2 class="review-author">- John D.</h2>
+                </div>
+                <div class="review">
+                    <div class="rating">
+                        <img src="Icons/star.svg" alt="star" width="16">
+                        <img src="Icons/star.svg" alt="star" width="16">
+                        <img src="Icons/star.svg" alt="star" width="16">
+                        <img src="Icons/star.svg" alt="star" width="16">
+                        <img src="Icons/star.svg" alt="star" width="16">
+                    </div>
+                    <p class="review-text">Highly recommended!</p>
+                    <h2 class="review-author">- Sarah K.</h2>
+                </div>
+                <div class="review">
+                    <div class="rating">
+                        <img src="Icons/star.svg" alt="star" width="16">
+                        <img src="Icons/star.svg" alt="star" width="16">
+                        <img src="Icons/star.svg" alt="star" width="16">
+                        <img src="Icons/star.svg" alt="star" width="16">
+                        <img src="Icons/star.svg" alt="star" width="16">
+                    </div>
+                    <p class="review-text">Delicious food and friendly staff!</p>
+                    <h2 class="review-author">- Emily R.</h2>
                 </div>
             </div>
-
-            <div class="card card-top-right">
-                <picture>
-                    <source srcset="Images/Categories/Starters.webp" type="image/webp">
-                    <img class="card-img" src="Images/Categories/Starters.png" alt="">
-                </picture>
-                <h2>Starters</h2>
-                <div class="circle-icon">
-                    <img src="Icons/arrow.svg" alt="arrow right" width="16">
+            <div id="about-us-card">
+                <div id="about-us-image">
+                    <picture>
+                        <source srcset="Images/Restaurant/UmochiShopfront.webp" type="image/webp">
+                        <img src="Images/Restaurant/UmochiShopfront.jpg" alt="Umochi restaurant entrance under cherry blossoms" width="800" height="1067">
+                    </picture>
+                    <span class="about-badge">Family-<br>owned</span>
+                </div>
+                <div id="about-us-content">
+                    <span class="eyebrow">Our story</span>
+                    <p>We are a family-owned restaurant dedicated to providing the best sushi and Japanese cuisine in town. Our chefs use only the freshest ingredients to create delicious dishes that will transport you to Japan with every bite.</p>
+                    <a class="about-link" href="Pages/about.html">Visit us →</a>
                 </div>
             </div>
-
-            <div class="card card-bottom-left">
-                <picture>
-                    <source srcset="Images/Categories/Drinks.webp" type="image/webp">
-                    <img class="card-img" src="Images/Categories/Drinks.png" alt="">
-                </picture>
-                <h2>Drinks</h2>
-                <div class="circle-icon">
-                    <img src="Icons/arrow.svg" alt="arrow right" width="16">
-                </div>
-            </div>
-
-            <div class="card card-bottom-mid">
-                <picture>
-                    <source srcset="Images/Categories/Desserts.webp" type="image/webp">
-                    <img class="card-img" src="Images/Categories/Desserts.png" alt="">
-                </picture>
-                <h2>Desserts</h2>
-                <div class="circle-icon">
-                    <img src="Icons/arrow.svg" alt="arrow right" width="16">
-                </div>
-            </div>
-
-            <div class="card card-tall-right">
-                <picture>
-                    <source srcset="Images/Categories/Ramen&Wok.webp" type="image/webp">
-                    <img class="card-img" src="Images/Categories/Ramen&Wok.png" alt="">
-                </picture>
-                <h2>Ramen & Wok</h2>
-                <div class="circle-icon">
-                    <img src="Icons/arrow.svg" alt="arrow right" width="16">
-                </div>
-            </div>
-        </div>
-
-        <a class="set-builder-banner" href="#">
-            <div class="banner-content">
-                <h3>Build Your Own Set</h3>
-                <p>Pick your favorite rolls, nigiri, and sides to create a custom box.</p>
-            </div>
-            <span class="builder-btn">Start building →</span>
-        </a>
-    </section>
-
-    <section id="about-us">
-        <div class="section-title">
-            <h1>About Us</h1>
-        </div>
-        <div class="reviews-list">
-            <div class="review">
-                <div class="rating">
-                    <img src="Icons/star.svg" alt="star" width="16">
-                    <img src="Icons/star.svg" alt="star" width="16">
-                    <img src="Icons/star.svg" alt="star" width="16">
-                    <img src="Icons/star.svg" alt="star" width="16">
-                    <img src="Icons/star.svg" alt="star" width="16">
-                </div>
-                <p class="review-text">Great food and excellent service!</p>
-                <h2 class="review-author">- John D.</h2>
-            </div>
-            <div class="review">
-                <div class="rating">
-                    <img src="Icons/star.svg" alt="star" width="16">
-                    <img src="Icons/star.svg" alt="star" width="16">
-                    <img src="Icons/star.svg" alt="star" width="16">
-                    <img src="Icons/star.svg" alt="star" width="16">
-                    <img src="Icons/star.svg" alt="star" width="16">
-                </div>
-                <p class="review-text">Highly recommended!</p>
-                <h2 class="review-author">- Sarah K.</h2>
-            </div>
-            <div class="review">
-                <div class="rating">
-                    <img src="Icons/star.svg" alt="star" width="16">
-                    <img src="Icons/star.svg" alt="star" width="16">
-                    <img src="Icons/star.svg" alt="star" width="16">
-                    <img src="Icons/star.svg" alt="star" width="16">
-                    <img src="Icons/star.svg" alt="star" width="16">
-                </div>
-                <p class="review-text">Delicious food and friendly staff!</p>
-                <h2 class="review-author">- Emily R.</h2>
-            </div>
-        </div>
-        <div id="about-us-card">
-            <div id="about-us-image">
-                <picture>
-                    <source srcset="Images/Restaurant/UmochiShopfront.webp" type="image/webp">
-                    <img src="Images/Restaurant/UmochiShopfront.jpg" alt="Umochi restaurant entrance under cherry blossoms" width="800" height="1067">
-                </picture>
-                <span class="about-badge">Family-<br>owned</span>
-            </div>
-            <div id="about-us-content">
-                <span class="eyebrow">Our story</span>
-                <p>We are a family-owned restaurant dedicated to providing the best sushi and Japanese cuisine in town. Our chefs use only the freshest ingredients to create delicious dishes that will transport you to Japan with every bite.</p>
-                <a class="about-link" href="Pages/about.html">Visit us →</a>
-            </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <site-footer></site-footer>
 
@@ -185,5 +187,8 @@
     <script src="Scripts/slider.js"></script>
     <script src="Scripts/hamburger-button.js"></script>
     <script src="Scripts/to-top.js"></script>
+    <script src="Data/productsDB.js"></script>
+    <script src="Scripts/cart-data.js"></script>
+    <script src="Scripts/mini-basket.js"></script>
 </body>
 </html>

@@ -17,8 +17,8 @@
     <main id="about">
         <section id="about-hero" aria-labelledby="about-title">
             <div id="about-hero-content">
-                <h1 id="about-title">Japanese food, made with care</h1>
-                <p>Umochi is a family-owned restaurant serving sushi, ramen and Japanese desserts. Our chefs use only the freshest ingredients, so every bite feels like a small trip to Japan.</p>
+                <h1 id="about-title">Sushi and ramen on Denny Street</h1>
+                <p>Umochi is a family-owned restaurant in Tralee serving sushi, ramen and Japanese desserts, all made fresh.</p>
                 <a class="about-link" href="menu.html">View our menu →</a>
             </div>
             <div id="about-hero-image">
@@ -45,6 +45,57 @@
                     <p>Every guest is part of the family.</p>
                 </li>
             </ol>
+        </section>
+
+        <section id="about-story" aria-labelledby="story-title">
+            <h2 id="story-title">Our story</h2>
+            <picture class="story-image story-image-left">
+                <source srcset="../Images/Restaurant/UmochiShopfront.webp" type="image/webp">
+                <img src="../Images/Restaurant/UmochiShopfront.jpg" alt="Umochi restaurant entrance under cherry blossoms" width="800" height="1067" loading="lazy">
+            </picture>
+            <p>Umochi is a small family kitchen on Denny Street in Tralee. We make sushi fresh by hand and prepare every roll and bowl to order. The recipes come from traditional Japanese cooking, with a few changes of our own.</p>
+            <p>Our menu has sushi, starters, ramen, desserts and drinks. Come for a quick lunch, a family dinner or a celebration.</p>
+            <p>Order a few plates to share and enjoy the evening. You can also book a table online.</p>
+        </section>
+
+        <section id="about-links" aria-labelledby="links-title">
+            <h2 id="links-title">Learn more</h2>
+            <p>Curious about Japanese food? These sites are worth a visit.</p>
+            <ul id="about-links-list">
+                <li>
+                    <a class="learn-link" href="https://www.japan.travel/en/guide/sushi-in-japan/" target="_blank" rel="noopener">
+                        <span>
+                            <strong>Sushi in Japan</strong>
+                            <small>Official guide by the Japan National Tourism Organization</small>
+                        </span>
+                        <span class="circle-icon">
+                            <img src="../Icons/arrow.svg" alt="opens in a new tab" width="16">
+                        </span>
+                    </a>
+                </li>
+                <li>
+                    <a class="learn-link" href="https://www.japan-guide.com/e/e2038.html" target="_blank" rel="noopener">
+                        <span>
+                            <strong>Sushi on Japan Guide</strong>
+                            <small>Types of sushi and how they are eaten</small>
+                        </span>
+                        <span class="circle-icon">
+                            <img src="../Icons/arrow.svg" alt="opens in a new tab" width="16">
+                        </span>
+                    </a>
+                </li>
+                <li>
+                    <a class="learn-link" href="https://en.wikipedia.org/wiki/Sushi" target="_blank" rel="noopener">
+                        <span>
+                            <strong>Sushi on Wikipedia</strong>
+                            <small>History, styles and ingredients</small>
+                        </span>
+                        <span class="circle-icon">
+                            <img src="../Icons/arrow.svg" alt="opens in a new tab" width="16">
+                        </span>
+                    </a>
+                </li>
+            </ul>
         </section>
 
         <section id="about-contact" aria-labelledby="contact-title">
@@ -95,10 +146,20 @@
                 <div id="about-hours-card">
                     <table id="about-hours">
                         <caption>Opening hours</caption>
+                        <thead>
+                            <tr>
+                                <th rowspan="2" scope="col">Day</th>
+                                <th colspan="2" scope="colgroup">Hours</th>
+                            </tr>
+                            <tr>
+                                <th scope="col">Opens</th>
+                                <th scope="col">Closes</th>
+                            </tr>
+                        </thead>
                         <tbody>
-                            <tr><th scope="row">Mon – Thu</th><td>12:00 – 22:00</td></tr>
-                            <tr><th scope="row">Fri – Sat</th><td>12:00 – 23:00</td></tr>
-                            <tr><th scope="row">Sunday</th><td>13:00 – 21:00</td></tr>
+                            <tr><th scope="row">Mon – Thu</th><td>12:00</td><td>22:00</td></tr>
+                            <tr><th scope="row">Fri – Sat</th><td>12:00</td><td>23:00</td></tr>
+                            <tr><th scope="row">Sunday</th><td>13:00</td><td>21:00</td></tr>
                         </tbody>
                     </table>
                 </div>
@@ -120,6 +181,9 @@
     <script src="../Components/Footer.js"></script>
     <script src="../Scripts/hamburger-button.js"></script>
     <script src="../Scripts/to-top.js"></script>
+    <script src="../Data/productsDB.js"></script>
+    <script src="../Scripts/cart-data.js"></script>
+    <script src="../Scripts/mini-basket.js"></script>
 </body>
 
 </html>

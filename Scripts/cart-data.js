@@ -1,5 +1,5 @@
-let cart = [];
 const cart_key = "cart";
+let cart = getCart();
 
 function cartItem(INname, INquantity){
     this.name = INname;
@@ -12,10 +12,34 @@ function getCart(){
 
 function saveCart(){
     localStorage.setItem(cart_key, JSON.stringify(cart));
+    document.dispatchEvent(new Event("cart-change"));
 }
 
 function addToCart(name, quantity){
-    cartProduct = new cartItem(name, quantity);
-    cart.push(cartProduct);
+    const existing = cart.find(function(item){
+        return item.name == name;
+    });
+
+    if (existing) {
+        existing.quantity += quantity;
+    } else {
+        cart.push(new cartItem(name, quantity));
+    }
+}
+
+function clearCart(){
+    cart = [];
+}
+
+function changeQuantity(name, change){
+    const item = cart.find(function(item){
+        return item.name == name;
+    });
+
+    item.quantity += change;
+
+    if (item.quantity <= 0) {
+        cart.splice(cart.indexOf(item), 1);
+    }
 }
 

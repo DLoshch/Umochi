@@ -14,89 +14,79 @@
 <body class="has-order-bar">
     <site-header root="../"></site-header>
 
-    <section id="search-options">
-        <input type="text" id="search-bar" placeholder="Search..." aria-label="Search the menu">
-        <fieldset id="search-categories">
-            <legend>Categories</legend>
-            <div id="category-buttons">
-                <label class="option">
-                    <input type="radio" name="category" value="all" checked>
-                    <span>All</span>
-                </label>
-                <label class="option">
-                    <input type="radio" name="category" value="sushi">
-                    <span>Sushi</span>
-                </label>
-                <label class="option">
-                    <input type="radio" name="category" value="starters">
-                    <span>Starters</span>
-                </label>
-                <label class="option">
-                    <input type="radio" name="category" value="ramen">
-                    <span>Ramen</span>
-                </label>
-                <label class="option">
-                    <input type="radio" name="category" value="desserts">
-                    <span>Desserts</span>
-                </label>
-                <label class="option">
-                    <input type="radio" name="category" value="drinks">
-                    <span>Drinks</span>
-                </label>
-            </div>
-        </fieldset>
-        <fieldset id="search-filters">
-            <legend>Filters</legend>
-            <div id="filter-buttons">
-                <label class="option">
-                    <input type="checkbox" name="filter" value="vegetarian">
-                    <span>Vegetarian</span>
-                </label>
-                <label class="option">
-                    <input type="checkbox" name="filter" value="vegan">
-                    <span>Vegan</span>
-                </label>
-                <label class="option">
-                    <input type="checkbox" name="filter" value="gluten-free">
-                    <span>Gluten-Free</span>
-                </label>
-                <label class="option">
-                    <input type="checkbox" name="filter" value="spicy">
-                    <span>Spicy</span>
-                </label>
-            </div>
-        </fieldset>
-    </section>
-
-    <section id="menu">
-        <div id="menu-items"></div>
-        <dialog id="menu-summary" aria-labelledby="order-title">
-            <div id="order-header">
-                <h1 id="order-title">Your order</h1>
-                <button id="order-close" type="button" aria-label="Close order">&times;</button>
-            </div>
-            <div id="order-items">
-                <div class="order-item">
-                    <picture>
-                        <source srcset="../Images/Products/Desserts/caramel-purin.webp" type="image/webp">
-                        <img src="../Images/Products/Desserts/caramel-purin.png" alt="">
-                    </picture>
-                    <div class="order-item-data">
-                        <span class="order-item-name">Caramel Purin</span>
-                        <span class="order-item-price">2 × €4.80</span>
-                    </div>
-                    <span class="order-item-total">€9.60</span>
+    <main>
+        <section id="search-options">
+            <input type="search" id="search-bar" placeholder="Search..." aria-label="Search the menu">
+            <fieldset id="search-categories">
+                <legend>Categories</legend>
+                <div id="category-buttons">
+                    <label class="option">
+                        <input type="radio" name="category" value="all" checked>
+                        <span>All</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="category" value="sushi">
+                        <span>Sushi</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="category" value="starters">
+                        <span>Starters</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="category" value="ramen">
+                        <span>Ramen</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="category" value="desserts">
+                        <span>Desserts</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="category" value="drinks">
+                        <span>Drinks</span>
+                    </label>
                 </div>
-            </div>
-            <hr>
-            <div id="order-subtotal">
-                <span>Subtotal:</span>
-                <span id="subtotal-price">€0.00</span>
-            </div>
-            <p>Delivery and offers are calculated at checkout</p>
-            <a id="checkout-button" href="checkout.html">Checkout</a>
-        </dialog>
-    </section>
+            </fieldset>
+            <fieldset id="search-filters">
+                <legend>Filters</legend>
+                <div id="filter-buttons">
+                    <label class="option">
+                        <input type="checkbox" name="filter" value="vegetarian">
+                        <span>Vegetarian</span>
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="filter" value="vegan">
+                        <span>Vegan</span>
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="filter" value="gluten-free">
+                        <span>Gluten-Free</span>
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="filter" value="spicy">
+                        <span>Spicy</span>
+                    </label>
+                </div>
+            </fieldset>
+        </section>
+
+        <section id="menu">
+            <div id="menu-items"></div>
+            <dialog id="menu-summary" aria-labelledby="order-title">
+                <div id="order-header">
+                    <h1 id="order-title">Your order</h1>
+                    <button id="order-close" type="button" aria-label="Close order"><img src="../Icons/close.svg" alt="" width="20"></button>
+                </div>
+                <div id="order-items"></div>
+                <button id="order-clear" type="button">Clear order</button>
+                <hr>
+                <div id="order-subtotal">
+                    <span id="subtotal-price">€0.00</span>
+                </div>
+                <p>Delivery and offers are calculated at checkout</p>
+                <a id="checkout-button" href="checkout.html">Checkout</a>
+            </dialog>
+        </section>
+    </main>
 
     <button id="order-bar" type="button" aria-haspopup="dialog">
         <span id="order-bar-label">View order · 0 items</span>
@@ -115,6 +105,9 @@
     <script src="../Scripts/to-top.js"></script>
     <script src="../Data/productsDB.js"></script>
     <script src="../Scripts/cart-data.js"></script>
+    <script src="../Scripts/mini-basket.js"></script>
+    <script src="../Scripts/toast.js"></script>
+    <script src="../Scripts/order-items.js"></script>
     <script src="../Scripts/menu-page.js"></script>
 </body>
 </html>

@@ -14,8 +14,7 @@ class SiteHeader extends HTMLElement {
                 <nav>
                     <ul id="nav-links">
                         <li class="has-mega nav-menu">
-                            <a href="${root}Pages/menu.html">Menu</a>
-                            <button class="mega-toggle" type="button" data-label="menu" aria-label="Show menu links" aria-expanded="false" aria-controls="menu-menu"></button>
+                            <button class="mega-toggle" type="button" data-label="menu" aria-label="Show menu links" aria-expanded="false" aria-controls="menu-menu">Menu</button>
                             <div class="mega-menu" id="menu-menu">
                                 <div id="mega-dishes">
                                     <h3>Dishes</h3>
@@ -40,13 +39,13 @@ class SiteHeader extends HTMLElement {
                             </div>
                         </li>
                         <li class="has-mega nav-about">
-                            <a href="${root}Pages/about.html">About</a>
-                            <button class="mega-toggle" type="button" data-label="about" aria-label="Show about links" aria-expanded="false" aria-controls="about-menu"></button>
+                            <button class="mega-toggle" type="button" data-label="more" aria-label="Show more links" aria-expanded="false" aria-controls="about-menu">More</button>
                             <div class="mega-menu" id="about-menu">
                                 <div class="mega-discover">
                                     <h3>Discover</h3>
                                     <ul>
                                         <li><a href="${root}Pages/about.html">About us</a></li>
+                                        <li><a href="${root}Pages/book.html">Book a table</a></li>
                                         <li><a href="${root}index.html#about-us">Our story</a></li>
                                         <li><a href="${root}Pages/about.html#about-contact">Get in touch</a></li>
                                         <li><a href="${root}Pages/about.html#about-visit">Find us</a></li>
@@ -100,6 +99,7 @@ class SiteHeader extends HTMLElement {
                                 <h3>Discover</h3>
                                 <ul>
                                     <li><a href="${root}Pages/about.html">About us</a></li>
+                                    <li><a href="${root}Pages/book.html">Book a table</a></li>
                                     <li><a href="${root}index.html#about-us">Our story</a></li>
                                     <li><a href="${root}Pages/about.html#about-contact">Get in touch</a></li>
                                     <li><a href="${root}Pages/about.html#about-visit">Find us</a></li>
@@ -118,13 +118,6 @@ class SiteHeader extends HTMLElement {
             </nav>
         </div>
         `;
-
-        const normalize = path => path.replace(/index\.html$/, "");
-        this.querySelectorAll("#nav-links > li > a").forEach(link => {
-            if (normalize(link.pathname) === normalize(location.pathname)) {
-                link.setAttribute("aria-current", "page");
-            }
-        });
     }
 }
 

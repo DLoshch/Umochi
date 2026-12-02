@@ -14,131 +14,133 @@
 <body>
     <site-header root="../"></site-header>
 
-    <section id="product" aria-labelledby="product-title">
-        <div id="product-gallery">
-            <div id="product-image">
-                <picture>
-                    <source srcset="../Images/Products/Sushi/classic-set.webp" type="image/webp">
-                    <img src="../Images/Products/Sushi/classic-set.png" alt="Classic Set sushi platter: salmon and tuna nigiri, California rolls and cucumber maki on a black tray" width="800" height="800">
-                </picture>
-            </div>
-        </div>
-
-        <div id="product-info">
-            <a id="product-category" href="menu.html?category=sushi">Sushi</a>
-            <h1 id="product-title">Classic Set</h1>
-            <div id="product-rating">
-                <span role="img" aria-label="Rated 4.8 out of 5">
-                    <img src="../Icons/star.svg" alt="" width="16">
-                    <img src="../Icons/star.svg" alt="" width="16">
-                    <img src="../Icons/star.svg" alt="" width="16">
-                    <img src="../Icons/star.svg" alt="" width="16">
-                    <img src="../Icons/star.svg" alt="" width="16">
-                </span>
-                <span>4.8</span>
-                <span>(124)</span>
-            </div>
-            <p id="product-price">€24.90</p>
-
-            <p id="product-description">A classic mix for sharing: 8 salmon nigiri, 4 tuna nigiri, 6 California rolls with sesame and 6 cucumber maki. Served with soy sauce, wasabi and pickled ginger.</p>
-
-            <form id="product-form">
-                <fieldset id="product-sauce">
-                    <legend>Dipping sauce</legend>
-                    <label class="option">
-                        <input type="radio" name="sauce" value="soy" checked>
-                        <span>Classic soy</span>
-                    </label>
-                    <label class="option">
-                        <input type="radio" name="sauce" value="gluten-free-soy">
-                        <span>Gluten-free soy</span>
-                    </label>
-                    <label class="option">
-                        <input type="radio" name="sauce" value="spicy-mayo">
-                        <span>Spicy mayo</span>
-                    </label>
-                </fieldset>
-
-                <details id="product-extras" class="accordion-item">
-                    <summary>Add extras</summary>
-                    <fieldset>
-                        <legend class="visually-hidden">Extras</legend>
-                        <label class="option">
-                            <input type="checkbox" name="extras" value="wasabi">
-                            <span>Extra wasabi</span>
-                        </label>
-                        <label class="option">
-                            <input type="checkbox" name="extras" value="ginger">
-                            <span>Extra ginger</span>
-                        </label>
-                        <label class="option">
-                            <input type="checkbox" name="extras" value="chopsticks">
-                            <span>Chopsticks and napkins</span>
-                        </label>
-                    </fieldset>
-                    <fieldset id="product-addons">
-                        <legend>Goes well with</legend>
-                        <label class="addon">
-                            <input type="checkbox" name="addons" value="ramune">
-                            <picture>
-                                <source srcset="../Images/Products/Drinks/ramune.webp" type="image/webp">
-                                <img src="../Images/Products/Drinks/ramune.png" alt="" width="800" height="800" loading="lazy">
-                            </picture>
-                            <span class="addon-name">Ramune</span>
-                            <span class="addon-price">+€3.50</span>
-                        </label>
-                        <label class="addon">
-                            <input type="checkbox" name="addons" value="strawberry-daifuku">
-                            <picture>
-                                <source srcset="../Images/Products/Desserts/strawberry-daifuku.webp" type="image/webp">
-                                <img src="../Images/Products/Desserts/strawberry-daifuku.png" alt="" width="800" height="800" loading="lazy">
-                            </picture>
-                            <span class="addon-name">Strawberry Daifuku</span>
-                            <span class="addon-price">+€5.50</span>
-                        </label>
-                    </fieldset>
-                </details>
-
-                <div id="product-actions">
-                    <div id="product-quantity">
-                        <label for="quantity" class="visually-hidden">Quantity</label>
-                        <button type="button" class="quantity-button" aria-label="Decrease quantity">−</button>
-                        <input type="number" id="quantity" name="quantity" min="1" max="20" value="1">
-                        <button type="button" class="quantity-button" aria-label="Increase quantity">+</button>
-                    </div>
-                    <button id="add-to-order" type="button">Add to order · €24.90</button>
+    <main>
+        <section id="product" aria-labelledby="product-title">
+            <div id="product-gallery">
+                <div id="product-image">
+                    <picture>
+                        <source srcset="../Images/Products/Sushi/classic-set.webp" type="image/webp">
+                        <img src="../Images/Products/Sushi/classic-set.png" alt="Classic Set sushi platter: salmon and tuna nigiri, California rolls and cucumber maki on a black tray" width="800" height="800">
+                    </picture>
                 </div>
-            </form>
-        </div>
-    </section>
+            </div>
 
-    <section id="product-details">
-        <h2 class="visually-hidden">Product details</h2>
+            <div id="product-info">
+                <a id="product-category" href="menu.html?category=sushi">Sushi</a>
+                <h1 id="product-title">Classic Set</h1>
+                <div id="product-rating">
+                    <span role="img" aria-label="Rated 4.8 out of 5">
+                        <img src="../Icons/star.svg" alt="" width="16">
+                        <img src="../Icons/star.svg" alt="" width="16">
+                        <img src="../Icons/star.svg" alt="" width="16">
+                        <img src="../Icons/star.svg" alt="" width="16">
+                        <img src="../Icons/star.svg" alt="" width="16">
+                    </span>
+                    <span>4.8</span>
+                    <span>(124)</span>
+                </div>
+                <p id="product-price">€24.90</p>
 
-        <details class="accordion-item" name="product-details" open>
-            <summary>Ingredients</summary>
-            <ul>
-                <li>Salmon and tuna</li>
-                <li>Crab, avocado and cucumber</li>
-                <li>Sushi rice and nori</li>
-                <li>Sesame seeds</li>
-            </ul>
-        </details>
+                <p id="product-description">A classic mix for sharing: 8 salmon nigiri, 4 tuna nigiri, 6 California rolls with sesame and 6 cucumber maki. Served with soy sauce, wasabi and pickled ginger.</p>
 
-        <details class="accordion-item" name="product-details">
-            <summary>Allergens</summary>
-            <p>Contains fish, crustaceans, sesame and soy. May contain traces of gluten and egg.</p>
-        </details>
+                <form id="product-form">
+                    <fieldset id="product-sauce">
+                        <legend>Dipping sauce</legend>
+                        <label class="option">
+                            <input type="radio" name="sauce" value="soy" checked>
+                            <span>Classic soy</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="sauce" value="gluten-free-soy">
+                            <span>Gluten-free soy</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="sauce" value="spicy-mayo">
+                            <span>Spicy mayo</span>
+                        </label>
+                    </fieldset>
 
-        <details class="accordion-item" name="product-details">
-            <summary>Delivery and collection</summary>
-            <ul>
-                <li>Prepared fresh to order</li>
-                <li>Delivery in about 40 minutes</li>
-                <li>Collection ready in 20 minutes</li>
-            </ul>
-        </details>
-    </section>
+                    <details id="product-extras" class="accordion-item">
+                        <summary>Add extras</summary>
+                        <fieldset>
+                            <legend class="visually-hidden">Extras</legend>
+                            <label class="option">
+                                <input type="checkbox" name="extras" value="wasabi">
+                                <span>Extra wasabi</span>
+                            </label>
+                            <label class="option">
+                                <input type="checkbox" name="extras" value="ginger">
+                                <span>Extra ginger</span>
+                            </label>
+                            <label class="option">
+                                <input type="checkbox" name="extras" value="chopsticks">
+                                <span>Chopsticks and napkins</span>
+                            </label>
+                        </fieldset>
+                        <fieldset id="product-addons">
+                            <legend>Goes well with</legend>
+                            <label class="addon">
+                                <input type="checkbox" name="addons" value="ramune">
+                                <picture>
+                                    <source srcset="../Images/Products/Drinks/ramune.webp" type="image/webp">
+                                    <img src="../Images/Products/Drinks/ramune.png" alt="" width="800" height="800" loading="lazy">
+                                </picture>
+                                <span class="addon-name">Ramune</span>
+                                <span class="addon-price">+€3.50</span>
+                            </label>
+                            <label class="addon">
+                                <input type="checkbox" name="addons" value="strawberry-daifuku">
+                                <picture>
+                                    <source srcset="../Images/Products/Desserts/strawberry-daifuku.webp" type="image/webp">
+                                    <img src="../Images/Products/Desserts/strawberry-daifuku.png" alt="" width="800" height="800" loading="lazy">
+                                </picture>
+                                <span class="addon-name">Strawberry Daifuku</span>
+                                <span class="addon-price">+€5.50</span>
+                            </label>
+                        </fieldset>
+                    </details>
+
+                    <div id="product-actions">
+                        <div id="product-quantity">
+                            <label for="quantity" class="visually-hidden">Quantity</label>
+                            <button type="button" class="quantity-button" aria-label="Decrease quantity">−</button>
+                            <input type="number" id="quantity" name="quantity" min="1" max="20" value="1">
+                            <button type="button" class="quantity-button" aria-label="Increase quantity">+</button>
+                        </div>
+                        <button id="add-to-order" type="button">Add to order · €24.90</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section id="product-details">
+            <h2 class="visually-hidden">Product details</h2>
+
+            <details id="product-ingredients" class="accordion-item" name="product-details" open>
+                <summary>Ingredients</summary>
+                <ul>
+                    <li>Salmon and tuna</li>
+                    <li>Crab, avocado and cucumber</li>
+                    <li>Sushi rice and nori</li>
+                    <li>Sesame seeds</li>
+                </ul>
+            </details>
+
+            <details id="product-allergens" class="accordion-item" name="product-details">
+                <summary>Allergens</summary>
+                <p>Contains fish, crustaceans, sesame and soy. May contain traces of gluten and egg.</p>
+            </details>
+
+            <details class="accordion-item" name="product-details">
+                <summary>Delivery and collection</summary>
+                <ul>
+                    <li>Prepared fresh to order</li>
+                    <li>Delivery in about 40 minutes</li>
+                    <li>Collection ready in 20 minutes</li>
+                </ul>
+            </details>
+        </section>
+    </main>
 
     <site-footer root="../"></site-footer>
 
@@ -150,5 +152,10 @@
     <script src="../Components/Footer.js"></script>
     <script src="../Scripts/hamburger-button.js"></script>
     <script src="../Scripts/to-top.js"></script>
+    <script src="../Data/productsDB.js"></script>
+    <script src="../Scripts/cart-data.js"></script>
+    <script src="../Scripts/mini-basket.js"></script>
+    <script src="../Scripts/toast.js"></script>
+    <script src="../Scripts/product-page.js"></script>
 </body>
 </html>
