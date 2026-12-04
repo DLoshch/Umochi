@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Umochi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body>
+    <header>
+        <a id="logo" href="../../index.html">
+            <img src="../../Icons/logo.svg" alt="umochi logo" width="24">
+            <span>umochi</span>
+        </a>
+        <input type="checkbox" id="menu-check" class="visually-hidden">
+        <label id="menu-toggle" for="menu-check">
+            <img src="../../Icons/menu.svg" alt="" width="24">
+        </label>
+        <div id="menu-dropdown">
+            <nav>
+                <ul id="nav-links">
+                    <li class="has-mega nav-menu">
+                        <input type="checkbox" id="menu-menu-check" class="mega-check visually-hidden">
+                        <label class="mega-toggle" for="menu-menu-check">Menu<img src="../../Icons/arrow-down.svg" alt="" width="24"></label>
+                        <div class="mega-menu" id="menu-menu">
+                            <div id="mega-dishes">
+                                <h3>Dishes</h3>
+                                <ul>
+                                    <li><a href="../../Pages/menu.html">Sushi & Rolls</a></li>
+                                    <li><a href="../../Pages/menu.html">Starters</a></li>
+                                    <li><a href="../../Pages/menu.html">Ramen & Wok</a></li>
+                                    <li><a href="../../Pages/menu.html">Desserts</a></li>
+                                    <li><a href="../../Pages/menu.html">Drinks</a></li>
+                                </ul>
+                                <a class="mega-link" href="../../Pages/menu.html">All dishes →</a>
+                            </div>
+                            <div id="mega-dietary">
+                                <h3>Dietary</h3>
+                                <ul>
+                                    <li><a href="../../Pages/menu.html">Vegetarian</a></li>
+                                    <li><a href="../../Pages/menu.html">Vegan</a></li>
+                                    <li><a href="../../Pages/menu.html">Gluten-free</a></li>
+                                    <li><a href="../../Pages/menu.html">Spicy</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="has-mega nav-about">
+                        <input type="checkbox" id="about-menu-check" class="mega-check visually-hidden">
+                        <label class="mega-toggle" for="about-menu-check">More<img src="../../Icons/arrow-down.svg" alt="" width="24"></label>
+                        <div class="mega-menu" id="about-menu">
+                            <div class="mega-discover">
+                                <h3>Discover</h3>
+                                <ul>
+                                    <li><a href="../../Pages/about.html">About us</a></li>
+                                    <li><a href="../../Pages/book.html">Book a table</a></li>
+                                    <li><a href="../../index.html#about-us">Our story</a></li>
+                                    <li><a href="../../Pages/about.html#about-contact">Get in touch</a></li>
+                                    <li><a href="../../Pages/about.html#about-visit">Find us</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-hours">
+                                <h3>Opening hours</h3>
+                                <p><span>Mon – Thu</span> 12:00 – 22:00</p>
+                                <p><span>Fri – Sat</span> 12:00 – 23:00</p>
+                                <p><span>Sunday</span> 13:00 – 21:00</p>
+                                <a class="mega-link" href="https://www.google.com/maps/search/?api=1&query=Denny+Street,+Tralee,+Co.+Kerry,+Ireland" target="_blank" rel="noopener">Get directions →</a>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <a id="cart" href="../../Pages/checkout.html">
+                <span>Basket(4)</span>
+                <img src="../../Icons/basket.svg" alt="shopping basket" width="36">
+            </a>
+        </div>
+    </header>
+    <div id="sub-header">
+        <nav id="category-bar" class="sub-bar">
+            <ul>
+                <li><a href="../../Pages/menu.html">All dishes</a></li>
+                <li><a href="../../Pages/menu.html">Sushi & Rolls</a></li>
+                <li><a href="../../Pages/menu.html">Starters</a></li>
+                <li><a href="../../Pages/menu.html">Ramen & Wok</a></li>
+                <li><a href="../../Pages/menu.html">Desserts</a></li>
+                <li><a href="../../Pages/menu.html">Drinks</a></li>
+                <li class="has-mega">
+                    <button class="mega-toggle" type="button">Dietary<img src="../../Icons/arrow-down.svg" alt="" width="24"></button>
+                    <div class="mega-menu" id="dietary-menu">
+                        <ul>
+                            <li><a href="../../Pages/menu.html">Vegetarian</a></li>
+                            <li><a href="../../Pages/menu.html">Vegan</a></li>
+                            <li><a href="../../Pages/menu.html">Gluten-free</a></li>
+                            <li><a href="../../Pages/menu.html">Spicy</a></li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+        <nav id="about-bar" class="sub-bar">
+            <ul>
+                <li class="has-mega">
+                    <button class="mega-toggle" type="button">More<img src="../../Icons/arrow-down.svg" alt="" width="24"></button>
+                    <div class="mega-menu" id="about-bar-menu">
+                        <div class="mega-discover">
+                            <h3>Discover</h3>
+                            <ul>
+                                <li><a href="../../Pages/about.html">About us</a></li>
+                                <li><a href="../../Pages/book.html">Book a table</a></li>
+                                <li><a href="../../index.html#about-us">Our story</a></li>
+                                <li><a href="../../Pages/about.html#about-contact">Get in touch</a></li>
+                                <li><a href="../../Pages/about.html#about-visit">Find us</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-hours">
+                            <h3>Opening hours</h3>
+                            <p><span>Mon – Thu</span> 12:00 – 22:00</p>
+                            <p><span>Fri – Sat</span> 12:00 – 23:00</p>
+                            <p><span>Sunday</span> 13:00 – 21:00</p>
+                            <a class="mega-link" href="https://www.google.com/maps/search/?api=1&query=Denny+Street,+Tralee,+Co.+Kerry,+Ireland" target="_blank" rel="noopener">Get directions →</a>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <main>
+        <section id="product">
+            <div id="product-gallery">
+                <div id="product-image">
+                    <picture>
+                        <source srcset="../../Images/Products/Sushi/unagi-set.webp" type="image/webp">
+                        <img src="../../Images/Products/Sushi/unagi-set.png" alt="Unagi Set" width="800" height="800">
+                    </picture>
+                </div>
+            </div>
+
+            <div id="product-info">
+                <a id="product-category" href="../menu.html">Sushi & Rolls</a>
+                <h1 id="product-title">Unagi Set</h1>
+                <div id="product-rating">
+                    <span role="img">
+                        <span class="star">
+                            <img src="../../Icons/star.svg" alt="" width="16">
+                            <span class="star-fill" style="width: 100%">
+                                <img src="../../Icons/star.svg" alt="" width="16">
+                            </span>
+                        </span>
+                        <span class="star">
+                            <img src="../../Icons/star.svg" alt="" width="16">
+                            <span class="star-fill" style="width: 100%">
+                                <img src="../../Icons/star.svg" alt="" width="16">
+                            </span>
+                        </span>
+                        <span class="star">
+                            <img src="../../Icons/star.svg" alt="" width="16">
+                            <span class="star-fill" style="width: 100%">
+                                <img src="../../Icons/star.svg" alt="" width="16">
+                            </span>
+                        </span>
+                        <span class="star">
+                            <img src="../../Icons/star.svg" alt="" width="16">
+                            <span class="star-fill" style="width: 100%">
+                                <img src="../../Icons/star.svg" alt="" width="16">
+                            </span>
+                        </span>
+                        <span class="star">
+                            <img src="../../Icons/star.svg" alt="" width="16">
+                            <span class="star-fill" style="width: 90%">
+                                <img src="../../Icons/star.svg" alt="" width="16">
+                            </span>
+                        </span>
+                    </span>
+                    <span>4.9</span>
+                    <span>(302)</span>
+                </div>
+                <p id="product-price">€28.90</p>
+
+                <p id="product-description">24 pieces: 12 rolls topped with glazed eel and 12 topped with avocado, all with cream cheese and cucumber.</p>
+
+                <form id="product-form">
+                    <fieldset id="product-sauce">
+                        <legend>Dipping sauce</legend>
+                        <label class="option">
+                            <input type="radio" name="sauce" value="soy" checked>
+                            <span>Classic soy</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="sauce" value="gluten-free-soy">
+                            <span>Gluten-free soy</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="sauce" value="spicy-mayo">
+                            <span>Spicy mayo</span>
+                        </label>
+                    </fieldset>
+
+                    <div id="product-extras" class="accordion-item">
+                        <input type="checkbox" id="product-extras-check" class="accordion-check visually-hidden">
+                        <label for="product-extras-check" class="accordion-title">Add extras<img src="../../Icons/arrow-down.svg" alt="" width="24"></label>
+                        <div class="accordion-content">
+                            <fieldset>
+                                <legend class="visually-hidden">Extras</legend>
+                                <label class="option">
+                                    <input type="checkbox" name="extras" value="wasabi">
+                                    <span>Extra wasabi</span>
+                                </label>
+                                <label class="option">
+                                    <input type="checkbox" name="extras" value="ginger">
+                                    <span>Extra ginger</span>
+                                </label>
+                                <label class="option">
+                                    <input type="checkbox" name="extras" value="chopsticks">
+                                    <span>Chopsticks and napkins</span>
+                                </label>
+                            </fieldset>
+                            <fieldset id="product-addons">
+                                <legend>Goes well with</legend>
+                                <label class="addon">
+                                    <input type="checkbox" name="addons" value="Iced Jasmine Tea">
+                                    <picture>
+                                        <source srcset="../../Images/Products/Drinks/iced-jasmine-tea.webp" type="image/webp">
+                                        <img src="../../Images/Products/Drinks/iced-jasmine-tea.png" alt="" width="800" height="800">
+                                    </picture>
+                                    <span class="addon-name">Iced Jasmine Tea</span>
+                                    <span class="addon-price">+€3.50</span>
+                                    <img class="addon-plus" src="../../Icons/plus.svg" alt="" width="20">
+                                    <img class="addon-check" src="../../Icons/check.svg" alt="" width="20">
+                                </label>
+                                <label class="addon">
+                                    <input type="checkbox" name="addons" value="Matcha Roll Cake">
+                                    <picture>
+                                        <source srcset="../../Images/Products/Desserts/matcha-roll-cake.webp" type="image/webp">
+                                        <img src="../../Images/Products/Desserts/matcha-roll-cake.png" alt="" width="800" height="800">
+                                    </picture>
+                                    <span class="addon-name">Matcha Roll Cake</span>
+                                    <span class="addon-price">+€5.80</span>
+                                    <img class="addon-plus" src="../../Icons/plus.svg" alt="" width="20">
+                                    <img class="addon-check" src="../../Icons/check.svg" alt="" width="20">
+                                </label>
+                            </fieldset>
+                        </div>
+                    </div>
+
+                    <div id="product-actions">
+                        <div id="product-quantity">
+                            <label for="quantity" class="visually-hidden">Quantity</label>
+                            <button type="button" class="quantity-button">−</button>
+                            <input type="number" id="quantity" name="quantity" min="1" max="20" value="1">
+                            <button type="button" class="quantity-button">+</button>
+                        </div>
+                        <button id="add-to-order" type="button">Add to order · €28.90</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section id="product-details">
+            <h2 class="visually-hidden">Product details</h2>
+
+            <div id="product-ingredients" class="accordion-item">
+                <input type="checkbox" id="product-ingredients-check" class="accordion-check visually-hidden" checked>
+                <label for="product-ingredients-check" class="accordion-title">Ingredients</label>
+                <div class="accordion-content">
+                    <ul>
+                        <li>Glazed eel</li>
+                        <li>Avocado</li>
+                        <li>Cream cheese</li>
+                        <li>Cucumber</li>
+                        <li>Eel sauce</li>
+                        <li>Sushi rice</li>
+                        <li>Nori</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div id="product-allergens" class="accordion-item">
+                <input type="checkbox" id="product-allergens-check" class="accordion-check visually-hidden">
+                <label for="product-allergens-check" class="accordion-title">Allergens</label>
+                <div class="accordion-content">
+                    <p>Contains fish, milk, gluten and soy.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <input type="checkbox" id="product-delivery-check" class="accordion-check visually-hidden">
+                <label for="product-delivery-check" class="accordion-title">Delivery and collection</label>
+                <div class="accordion-content">
+                    <ul>
+                        <li>Prepared fresh to order</li>
+                        <li>Delivery in about 40 minutes</li>
+                        <li>Collection ready in 20 minutes</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <span id="footer-logo">umochi</span>
+
+        <nav id="footer-nav">
+            <h3>Explore</h3>
+            <ul>
+                <li><a href="../../index.html">Home</a></li>
+                <li>
+                    <a href="../../Pages/menu.html">Menu</a>
+                    <ul>
+                        <li><a href="../../Pages/menu.html">Sushi</a></li>
+                        <li><a href="../../Pages/menu.html">Starters</a></li>
+                        <li><a href="../../Pages/menu.html">Ramen</a></li>
+                        <li><a href="../../Pages/menu.html">Desserts</a></li>
+                        <li><a href="../../Pages/menu.html">Drinks</a></li>
+                    </ul>
+                </li>
+                <li><a href="../../Pages/about.html">About</a></li>
+                <li><a href="../../Pages/book.html">Book a table</a></li>
+                <li><a href="../../Pages/checkout.html">Basket</a></li>
+                <li><a href="../../Pages/sitemap.html">Sitemap</a></li>
+            </ul>
+        </nav>
+
+        <div id="footer-contact">
+            <h3>Contact</h3>
+            <address>
+                <a href="mailto:T00305258@mymtu.ie">support@umochi.ie</a>
+                <a href="tel:+15550123456">+1 (555) 012-3456</a>
+            </address>
+        </div>
+
+        <div id="footer-hours">
+            <h3>Opening hours</h3>
+            <p><span>Mon – Thu</span> 12:00 – 22:00</p>
+            <p><span>Fri – Sat</span> 12:00 – 23:00</p>
+            <p><span>Sunday</span> 13:00 – 21:00</p>
+        </div>
+
+        <p id="footer-copyright"><a id="back-to-top" href="#" title="Back to top"><img src="../../Icons/arrow-up.svg" alt="Back to top" width="20"></a>&copy; 2026 Umochi. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

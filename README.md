@@ -1,6 +1,6 @@
 <h1 align="center">Umochi</h1>
 
-![Site view across devices](/Images/ReadMe/Responsinvness.png)
+![Site view across devices](/Images/ReadMe/Responsiveness.png)
 
 The Umochi site is live, please [CLICK HERE](https://dloshch.github.io/Umochi/#) to check the website.
 

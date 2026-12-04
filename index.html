@@ -6,13 +6,130 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Umochi</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
   <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <site-header></site-header>
+    <header>
+        <a id="logo" href="index.html">
+            <img src="Icons/logo.svg" alt="umochi logo" width="24">
+            <span>umochi</span>
+        </a>
+        <input type="checkbox" id="menu-check" class="visually-hidden">
+        <label id="menu-toggle" for="menu-check">
+            <img src="Icons/menu.svg" alt="" width="24">
+        </label>
+        <div id="menu-dropdown">
+            <nav>
+                <ul id="nav-links">
+                    <li class="has-mega nav-menu">
+                        <input type="checkbox" id="menu-menu-check" class="mega-check visually-hidden">
+                        <label class="mega-toggle" for="menu-menu-check">Menu<img src="Icons/arrow-down.svg" alt="" width="24"></label>
+                        <div class="mega-menu" id="menu-menu">
+                            <div id="mega-dishes">
+                                <h3>Dishes</h3>
+                                <ul>
+                                    <li><a href="Pages/menu.html">Sushi & Rolls</a></li>
+                                    <li><a href="Pages/menu.html">Starters</a></li>
+                                    <li><a href="Pages/menu.html">Ramen & Wok</a></li>
+                                    <li><a href="Pages/menu.html">Desserts</a></li>
+                                    <li><a href="Pages/menu.html">Drinks</a></li>
+                                </ul>
+                                <a class="mega-link" href="Pages/menu.html">All dishes →</a>
+                            </div>
+                            <div id="mega-dietary">
+                                <h3>Dietary</h3>
+                                <ul>
+                                    <li><a href="Pages/menu.html">Vegetarian</a></li>
+                                    <li><a href="Pages/menu.html">Vegan</a></li>
+                                    <li><a href="Pages/menu.html">Gluten-free</a></li>
+                                    <li><a href="Pages/menu.html">Spicy</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="has-mega nav-about">
+                        <input type="checkbox" id="about-menu-check" class="mega-check visually-hidden">
+                        <label class="mega-toggle" for="about-menu-check">More<img src="Icons/arrow-down.svg" alt="" width="24"></label>
+                        <div class="mega-menu" id="about-menu">
+                            <div class="mega-discover">
+                                <h3>Discover</h3>
+                                <ul>
+                                    <li><a href="Pages/about.html">About us</a></li>
+                                    <li><a href="Pages/book.html">Book a table</a></li>
+                                    <li><a href="index.html#about-us">Our story</a></li>
+                                    <li><a href="Pages/about.html#about-contact">Get in touch</a></li>
+                                    <li><a href="Pages/about.html#about-visit">Find us</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-hours">
+                                <h3>Opening hours</h3>
+                                <p><span>Mon – Thu</span> 12:00 – 22:00</p>
+                                <p><span>Fri – Sat</span> 12:00 – 23:00</p>
+                                <p><span>Sunday</span> 13:00 – 21:00</p>
+                                <a class="mega-link" href="https://www.google.com/maps/search/?api=1&query=Denny+Street,+Tralee,+Co.+Kerry,+Ireland" target="_blank" rel="noopener">Get directions →</a>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <a id="cart" href="Pages/checkout.html">
+                <span>Basket(4)</span>
+                <img src="Icons/basket.svg" alt="shopping basket" width="36">
+            </a>
+        </div>
+    </header>
+    <div id="sub-header">
+        <nav id="category-bar" class="sub-bar">
+            <ul>
+                <li><a href="Pages/menu.html">All dishes</a></li>
+                <li><a href="Pages/menu.html">Sushi & Rolls</a></li>
+                <li><a href="Pages/menu.html">Starters</a></li>
+                <li><a href="Pages/menu.html">Ramen & Wok</a></li>
+                <li><a href="Pages/menu.html">Desserts</a></li>
+                <li><a href="Pages/menu.html">Drinks</a></li>
+                <li class="has-mega">
+                    <button class="mega-toggle" type="button">Dietary<img src="Icons/arrow-down.svg" alt="" width="24"></button>
+                    <div class="mega-menu" id="dietary-menu">
+                        <ul>
+                            <li><a href="Pages/menu.html">Vegetarian</a></li>
+                            <li><a href="Pages/menu.html">Vegan</a></li>
+                            <li><a href="Pages/menu.html">Gluten-free</a></li>
+                            <li><a href="Pages/menu.html">Spicy</a></li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+        <nav id="about-bar" class="sub-bar">
+            <ul>
+                <li class="has-mega">
+                    <button class="mega-toggle" type="button">More<img src="Icons/arrow-down.svg" alt="" width="24"></button>
+                    <div class="mega-menu" id="about-bar-menu">
+                        <div class="mega-discover">
+                            <h3>Discover</h3>
+                            <ul>
+                                <li><a href="Pages/about.html">About us</a></li>
+                                <li><a href="Pages/book.html">Book a table</a></li>
+                                <li><a href="index.html#about-us">Our story</a></li>
+                                <li><a href="Pages/about.html#about-contact">Get in touch</a></li>
+                                <li><a href="Pages/about.html#about-visit">Find us</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-hours">
+                            <h3>Opening hours</h3>
+                            <p><span>Mon – Thu</span> 12:00 – 22:00</p>
+                            <p><span>Fri – Sat</span> 12:00 – 23:00</p>
+                            <p><span>Sunday</span> 13:00 – 21:00</p>
+                            <a class="mega-link" href="https://www.google.com/maps/search/?api=1&query=Denny+Street,+Tralee,+Co.+Kerry,+Ireland" target="_blank" rel="noopener">Get directions →</a>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </div>
 
     <main>
         <section id="offers-section">
@@ -27,22 +144,6 @@
                             <img src="Images/Offers/SpecialOffer3-Mobile.png" alt="Special offer: Dessert Set. Mochi, dorayaki and a drink at a special price.">
                         </picture>
                     </div>
-                    <div class="slide">
-                        <picture>
-                            <source media="(min-width: 48em)" srcset="Images/Offers/SpecialOffer2.webp" type="image/webp">
-                            <source media="(min-width: 48em)" srcset="Images/Offers/SpecialOffer2.png" type="image/png">
-                            <source srcset="Images/Offers/SpecialOffer2-Mobile.webp" type="image/webp">
-                            <img src="Images/Offers/SpecialOffer2-Mobile.png" alt="Special offer: Ramen Combo. Any ramen and a drink for a special price.">
-                        </picture>
-                    </div>
-                    <div class="slide">
-                        <picture>
-                            <source media="(min-width: 48em)" srcset="Images/Offers/SpecialOffer1.webp" type="image/webp">
-                            <source media="(min-width: 48em)" srcset="Images/Offers/SpecialOffer1.png" type="image/png">
-                            <source srcset="Images/Offers/SpecialOffer1-Mobile.webp" type="image/webp">
-                            <img src="Images/Offers/SpecialOffer1-Mobile.png" alt="Special offer: Sushi Combo. 12 pieces of our best rolls at a special price.">
-                        </picture>
-                    </div>
                 </div>
 
                 <div id="scroll-points"></div>
@@ -55,7 +156,7 @@
                 <img src="Icons/hot.svg" alt="umochi logo" width="36">
             </div>
             <div class="bento-grid">
-                <a class="card card-large" href="Pages/menu.html?category=sushi">
+                <a class="card card-large" href="Pages/menu.html">
                     <picture>
                         <source srcset="Images/Categories/Sushi&Rolls.webp" type="image/webp">
                         <img class="card-img" src="Images/Categories/Sushi&Rolls.png" alt="">
@@ -66,7 +167,7 @@
                     </div>
                 </a>
 
-                <a class="card card-top-right" href="Pages/menu.html?category=starters">
+                <a class="card card-top-right" href="Pages/menu.html">
                     <picture>
                         <source srcset="Images/Categories/Starters.webp" type="image/webp">
                         <img class="card-img" src="Images/Categories/Starters.png" alt="">
@@ -77,7 +178,7 @@
                     </div>
                 </a>
 
-                <a class="card card-bottom-left" href="Pages/menu.html?category=drinks">
+                <a class="card card-bottom-left" href="Pages/menu.html">
                     <picture>
                         <source srcset="Images/Categories/Drinks.webp" type="image/webp">
                         <img class="card-img" src="Images/Categories/Drinks.png" alt="">
@@ -88,7 +189,7 @@
                     </div>
                 </a>
 
-                <a class="card card-bottom-mid" href="Pages/menu.html?category=desserts">
+                <a class="card card-bottom-mid" href="Pages/menu.html">
                     <picture>
                         <source srcset="Images/Categories/Desserts.webp" type="image/webp">
                         <img class="card-img" src="Images/Categories/Desserts.png" alt="">
@@ -99,7 +200,7 @@
                     </div>
                 </a>
 
-                <a class="card card-tall-right" href="Pages/menu.html?category=ramen">
+                <a class="card card-tall-right" href="Pages/menu.html">
                     <picture>
                         <source srcset="Images/Categories/Ramen&Wok.webp" type="image/webp">
                         <img class="card-img" src="Images/Categories/Ramen&Wok.png" alt="">
@@ -165,7 +266,6 @@
                         <source srcset="Images/Restaurant/UmochiShopfront.webp" type="image/webp">
                         <img src="Images/Restaurant/UmochiShopfront.jpg" alt="Umochi restaurant entrance under cherry blossoms" width="800" height="1067">
                     </picture>
-                    <span class="about-badge">Family-<br>owned</span>
                 </div>
                 <div id="about-us-content">
                     <span class="eyebrow">Our story</span>
@@ -176,19 +276,47 @@
         </section>
     </main>
 
-    <site-footer></site-footer>
+    <footer>
+        <span id="footer-logo">umochi</span>
 
-    <button id="to-top" aria-label="Back to top">
-        <img src="Icons/arrow-up.svg" alt="" width="24">
-    </button>
+        <nav id="footer-nav">
+            <h3>Explore</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li>
+                    <a href="Pages/menu.html">Menu</a>
+                    <ul>
+                        <li><a href="Pages/menu.html">Sushi</a></li>
+                        <li><a href="Pages/menu.html">Starters</a></li>
+                        <li><a href="Pages/menu.html">Ramen</a></li>
+                        <li><a href="Pages/menu.html">Desserts</a></li>
+                        <li><a href="Pages/menu.html">Drinks</a></li>
+                    </ul>
+                </li>
+                <li><a href="Pages/about.html">About</a></li>
+                <li><a href="Pages/book.html">Book a table</a></li>
+                <li><a href="Pages/checkout.html">Basket</a></li>
+                <li><a href="Pages/sitemap.html">Sitemap</a></li>
+            </ul>
+        </nav>
 
-    <script src="Components/Header.js"></script>
-    <script src="Components/Footer.js"></script>
-    <script src="Scripts/slider.js"></script>
-    <script src="Scripts/hamburger-button.js"></script>
-    <script src="Scripts/to-top.js"></script>
-    <script src="Data/productsDB.js"></script>
-    <script src="Scripts/cart-data.js"></script>
-    <script src="Scripts/mini-basket.js"></script>
+        <div id="footer-contact">
+            <h3>Contact</h3>
+            <address>
+                <a href="mailto:T00305258@mymtu.ie">support@umochi.ie</a>
+                <a href="tel:+15550123456">+1 (555) 012-3456</a>
+            </address>
+        </div>
+
+        <div id="footer-hours">
+            <h3>Opening hours</h3>
+            <p><span>Mon – Thu</span> 12:00 – 22:00</p>
+            <p><span>Fri – Sat</span> 12:00 – 23:00</p>
+            <p><span>Sunday</span> 13:00 – 21:00</p>
+        </div>
+
+        <p id="footer-copyright"><a id="back-to-top" href="#" title="Back to top"><img src="Icons/arrow-up.svg" alt="Back to top" width="20"></a>&copy; 2026 Umochi. All rights reserved.</p>
+    </footer>
+
 </body>
 </html>

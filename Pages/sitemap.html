@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Umochi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+    <header>
+        <a id="logo" href="../index.html">
+            <img src="../Icons/logo.svg" alt="umochi logo" width="24">
+            <span>umochi</span>
+        </a>
+        <input type="checkbox" id="menu-check" class="visually-hidden">
+        <label id="menu-toggle" for="menu-check">
+            <img src="../Icons/menu.svg" alt="" width="24">
+        </label>
+        <div id="menu-dropdown">
+            <nav>
+                <ul id="nav-links">
+                    <li class="has-mega nav-menu">
+                        <input type="checkbox" id="menu-menu-check" class="mega-check visually-hidden">
+                        <label class="mega-toggle" for="menu-menu-check">Menu<img src="../Icons/arrow-down.svg" alt="" width="24"></label>
+                        <div class="mega-menu" id="menu-menu">
+                            <div id="mega-dishes">
+                                <h3>Dishes</h3>
+                                <ul>
+                                    <li><a href="../Pages/menu.html">Sushi & Rolls</a></li>
+                                    <li><a href="../Pages/menu.html">Starters</a></li>
+                                    <li><a href="../Pages/menu.html">Ramen & Wok</a></li>
+                                    <li><a href="../Pages/menu.html">Desserts</a></li>
+                                    <li><a href="../Pages/menu.html">Drinks</a></li>
+                                </ul>
+                                <a class="mega-link" href="../Pages/menu.html">All dishes →</a>
+                            </div>
+                            <div id="mega-dietary">
+                                <h3>Dietary</h3>
+                                <ul>
+                                    <li><a href="../Pages/menu.html">Vegetarian</a></li>
+                                    <li><a href="../Pages/menu.html">Vegan</a></li>
+                                    <li><a href="../Pages/menu.html">Gluten-free</a></li>
+                                    <li><a href="../Pages/menu.html">Spicy</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="has-mega nav-about">
+                        <input type="checkbox" id="about-menu-check" class="mega-check visually-hidden">
+                        <label class="mega-toggle" for="about-menu-check">More<img src="../Icons/arrow-down.svg" alt="" width="24"></label>
+                        <div class="mega-menu" id="about-menu">
+                            <div class="mega-discover">
+                                <h3>Discover</h3>
+                                <ul>
+                                    <li><a href="../Pages/about.html">About us</a></li>
+                                    <li><a href="../Pages/book.html">Book a table</a></li>
+                                    <li><a href="../index.html#about-us">Our story</a></li>
+                                    <li><a href="../Pages/about.html#about-contact">Get in touch</a></li>
+                                    <li><a href="../Pages/about.html#about-visit">Find us</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-hours">
+                                <h3>Opening hours</h3>
+                                <p><span>Mon – Thu</span> 12:00 – 22:00</p>
+                                <p><span>Fri – Sat</span> 12:00 – 23:00</p>
+                                <p><span>Sunday</span> 13:00 – 21:00</p>
+                                <a class="mega-link" href="https://www.google.com/maps/search/?api=1&query=Denny+Street,+Tralee,+Co.+Kerry,+Ireland" target="_blank" rel="noopener">Get directions →</a>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <a id="cart" href="../Pages/checkout.html">
+                <span>Basket(4)</span>
+                <img src="../Icons/basket.svg" alt="shopping basket" width="36">
+            </a>
+        </div>
+    </header>
+    <div id="sub-header">
+        <nav id="category-bar" class="sub-bar">
+            <ul>
+                <li><a href="../Pages/menu.html">All dishes</a></li>
+                <li><a href="../Pages/menu.html">Sushi & Rolls</a></li>
+                <li><a href="../Pages/menu.html">Starters</a></li>
+                <li><a href="../Pages/menu.html">Ramen & Wok</a></li>
+                <li><a href="../Pages/menu.html">Desserts</a></li>
+                <li><a href="../Pages/menu.html">Drinks</a></li>
+                <li class="has-mega">
+                    <button class="mega-toggle" type="button">Dietary<img src="../Icons/arrow-down.svg" alt="" width="24"></button>
+                    <div class="mega-menu" id="dietary-menu">
+                        <ul>
+                            <li><a href="../Pages/menu.html">Vegetarian</a></li>
+                            <li><a href="../Pages/menu.html">Vegan</a></li>
+                            <li><a href="../Pages/menu.html">Gluten-free</a></li>
+                            <li><a href="../Pages/menu.html">Spicy</a></li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+        <nav id="about-bar" class="sub-bar">
+            <ul>
+                <li class="has-mega">
+                    <button class="mega-toggle" type="button">More<img src="../Icons/arrow-down.svg" alt="" width="24"></button>
+                    <div class="mega-menu" id="about-bar-menu">
+                        <div class="mega-discover">
+                            <h3>Discover</h3>
+                            <ul>
+                                <li><a href="../Pages/about.html">About us</a></li>
+                                <li><a href="../Pages/book.html">Book a table</a></li>
+                                <li><a href="../index.html#about-us">Our story</a></li>
+                                <li><a href="../Pages/about.html#about-contact">Get in touch</a></li>
+                                <li><a href="../Pages/about.html#about-visit">Find us</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-hours">
+                            <h3>Opening hours</h3>
+                            <p><span>Mon – Thu</span> 12:00 – 22:00</p>
+                            <p><span>Fri – Sat</span> 12:00 – 23:00</p>
+                            <p><span>Sunday</span> 13:00 – 21:00</p>
+                            <a class="mega-link" href="https://www.google.com/maps/search/?api=1&query=Denny+Street,+Tralee,+Co.+Kerry,+Ireland" target="_blank" rel="noopener">Get directions →</a>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <main id="sitemap">
+        <h1 id="sitemap-title">Sitemap</h1>
+        <section class="sitemap-card">
+            <h2>Main pages</h2>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li>
+                    <a href="about.html">About us</a>
+                    <ul>
+                        <li><a href="../index.html#about-us">Our story</a></li>
+                        <li><a href="about.html#about-contact">Get in touch</a></li>
+                        <li><a href="about.html#about-visit">Find us</a></li>
+                    </ul>
+                </li>
+                <li><a href="book.html">Book a table</a></li>
+                <li><a href="checkout.html">Basket</a></li>
+                <li><a href="sitemap.html">Sitemap</a></li>
+            </ul>
+        </section>
+
+        <section class="sitemap-card">
+            <h2>Sushi</h2>
+            <ul class="sitemap-products">
+                <li><a href="Products/classic-set.html">Classic Set</a></li>
+                <li><a href="Products/salmon-lovers-set.html">Salmon Lovers Set</a></li>
+                <li><a href="Products/spicy-set.html">Spicy Set</a></li>
+                <li><a href="Products/unagi-set.html">Unagi Set</a></li>
+                <li><a href="Products/baked-set.html">Baked Set</a></li>
+                <li><a href="Products/hosomaki-mix.html">Hosomaki Mix</a></li>
+                <li><a href="Products/teriyaki-chicken-set.html">Teriyaki Chicken Set</a></li>
+                <li><a href="Products/tropical-set.html">Tropical Set</a></li>
+                <li><a href="Products/seared-salmon-set.html">Seared Salmon Set</a></li>
+                <li><a href="Products/seared-beef-set.html">Seared Beef Set</a></li>
+                <li><a href="Products/dragon-tempura-set.html">Dragon & Tempura Set</a></li>
+                <li><a href="Products/crunchy-tempura-set.html">Crunchy Tempura Set</a></li>
+            </ul>
+        </section>
+
+        <section class="sitemap-card">
+            <h2>Starters</h2>
+            <ul class="sitemap-products">
+                <li><a href="Products/edamame.html">Edamame</a></li>
+                <li><a href="Products/chicken-karaage.html">Chicken Karaage</a></li>
+                <li><a href="Products/takoyaki.html">Takoyaki</a></li>
+                <li><a href="Products/agedashi-tofu.html">Agedashi Tofu</a></li>
+                <li><a href="Products/miso-soup.html">Miso Soup</a></li>
+                <li><a href="Products/wakame-salad.html">Wakame Salad</a></li>
+                <li><a href="Products/shrimp-tempura.html">Shrimp Tempura</a></li>
+            </ul>
+        </section>
+
+        <section class="sitemap-card">
+            <h2>Ramen</h2>
+            <ul class="sitemap-products">
+                <li><a href="Products/tonkotsu-ramen.html">Tonkotsu Ramen</a></li>
+                <li><a href="Products/spicy-miso-ramen.html">Spicy Miso Ramen</a></li>
+                <li><a href="Products/shoyu-chicken-ramen.html">Shoyu Chicken Ramen</a></li>
+                <li><a href="Products/tantanmen.html">Tantanmen</a></li>
+                <li><a href="Products/veggie-miso-ramen.html">Veggie Miso Ramen</a></li>
+                <li><a href="Products/vegan-mushroom-ramen.html">Vegan Mushroom Ramen</a></li>
+            </ul>
+        </section>
+
+        <section class="sitemap-card">
+            <h2>Desserts</h2>
+            <ul class="sitemap-products">
+                <li><a href="Products/strawberry-daifuku.html">Strawberry Daifuku</a></li>
+                <li><a href="Products/mitarashi-dango.html">Mitarashi Dango</a></li>
+                <li><a href="Products/souffle-pancakes.html">Soufflé Pancakes</a></li>
+                <li><a href="Products/matcha-roll-cake.html">Matcha Roll Cake</a></li>
+                <li><a href="Products/matcha-parfait.html">Matcha Parfait</a></li>
+                <li><a href="Products/coconut-mango-pudding.html">Coconut Mango Pudding</a></li>
+                <li><a href="Products/caramel-purin.html">Caramel Purin</a></li>
+                <li><a href="Products/yuzu-jelly-cup.html">Yuzu Jelly Cup</a></li>
+            </ul>
+        </section>
+
+        <section class="sitemap-card">
+            <h2>Drinks</h2>
+            <ul class="sitemap-products">
+                <li><a href="Products/green-tea.html">Green Tea</a></li>
+                <li><a href="Products/matcha-latte.html">Matcha Latte</a></li>
+                <li><a href="Products/ramune.html">Ramune</a></li>
+                <li><a href="Products/iced-jasmine-tea.html">Iced Jasmine Tea</a></li>
+                <li><a href="Products/yuzu-lemonade.html">Yuzu Lemonade</a></li>
+                <li><a href="Products/spicy-ginger-soda.html">Spicy Ginger Soda</a></li>
+                <li><a href="Products/peach-oolong-tea.html">Peach Oolong Tea</a></li>
+                <li><a href="Products/hojicha-cold-brew.html">Hojicha Cold Brew</a></li>
+                <li><a href="Products/plum-soda.html">Plum Soda</a></li>
+                <li><a href="Products/lychee-soda.html">Lychee Soda</a></li>
+                <li><a href="Products/melon-soda.html">Melon Soda</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <span id="footer-logo">umochi</span>
+
+        <nav id="footer-nav">
+            <h3>Explore</h3>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li>
+                    <a href="../Pages/menu.html">Menu</a>
+                    <ul>
+                        <li><a href="../Pages/menu.html">Sushi</a></li>
+                        <li><a href="../Pages/menu.html">Starters</a></li>
+                        <li><a href="../Pages/menu.html">Ramen</a></li>
+                        <li><a href="../Pages/menu.html">Desserts</a></li>
+                        <li><a href="../Pages/menu.html">Drinks</a></li>
+                    </ul>
+                </li>
+                <li><a href="../Pages/about.html">About</a></li>
+                <li><a href="../Pages/book.html">Book a table</a></li>
+                <li><a href="../Pages/checkout.html">Basket</a></li>
+                <li><a href="../Pages/sitemap.html">Sitemap</a></li>
+            </ul>
+        </nav>
+
+        <div id="footer-contact">
+            <h3>Contact</h3>
+            <address>
+                <a href="mailto:T00305258@mymtu.ie">support@umochi.ie</a>
+                <a href="tel:+15550123456">+1 (555) 012-3456</a>
+            </address>
+        </div>
+
+        <div id="footer-hours">
+            <h3>Opening hours</h3>
+            <p><span>Mon – Thu</span> 12:00 – 22:00</p>
+            <p><span>Fri – Sat</span> 12:00 – 23:00</p>
+            <p><span>Sunday</span> 13:00 – 21:00</p>
+        </div>
+
+        <p id="footer-copyright"><a id="back-to-top" href="#" title="Back to top"><img src="../Icons/arrow-up.svg" alt="Back to top" width="20"></a>&copy; 2026 Umochi. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

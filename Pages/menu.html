@@ -4,19 +4,136 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Umochi - Menu</title>
+  <title>Umochi</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
   <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
 </head>
 
 <body class="has-order-bar">
-    <site-header root="../"></site-header>
+    <header>
+        <a id="logo" href="../index.html">
+            <img src="../Icons/logo.svg" alt="umochi logo" width="24">
+            <span>umochi</span>
+        </a>
+        <input type="checkbox" id="menu-check" class="visually-hidden">
+        <label id="menu-toggle" for="menu-check">
+            <img src="../Icons/menu.svg" alt="" width="24">
+        </label>
+        <div id="menu-dropdown">
+            <nav>
+                <ul id="nav-links">
+                    <li class="has-mega nav-menu">
+                        <input type="checkbox" id="menu-menu-check" class="mega-check visually-hidden">
+                        <label class="mega-toggle" for="menu-menu-check">Menu<img src="../Icons/arrow-down.svg" alt="" width="24"></label>
+                        <div class="mega-menu" id="menu-menu">
+                            <div id="mega-dishes">
+                                <h3>Dishes</h3>
+                                <ul>
+                                    <li><a href="../Pages/menu.html">Sushi & Rolls</a></li>
+                                    <li><a href="../Pages/menu.html">Starters</a></li>
+                                    <li><a href="../Pages/menu.html">Ramen & Wok</a></li>
+                                    <li><a href="../Pages/menu.html">Desserts</a></li>
+                                    <li><a href="../Pages/menu.html">Drinks</a></li>
+                                </ul>
+                                <a class="mega-link" href="../Pages/menu.html">All dishes →</a>
+                            </div>
+                            <div id="mega-dietary">
+                                <h3>Dietary</h3>
+                                <ul>
+                                    <li><a href="../Pages/menu.html">Vegetarian</a></li>
+                                    <li><a href="../Pages/menu.html">Vegan</a></li>
+                                    <li><a href="../Pages/menu.html">Gluten-free</a></li>
+                                    <li><a href="../Pages/menu.html">Spicy</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="has-mega nav-about">
+                        <input type="checkbox" id="about-menu-check" class="mega-check visually-hidden">
+                        <label class="mega-toggle" for="about-menu-check">More<img src="../Icons/arrow-down.svg" alt="" width="24"></label>
+                        <div class="mega-menu" id="about-menu">
+                            <div class="mega-discover">
+                                <h3>Discover</h3>
+                                <ul>
+                                    <li><a href="../Pages/about.html">About us</a></li>
+                                    <li><a href="../Pages/book.html">Book a table</a></li>
+                                    <li><a href="../index.html#about-us">Our story</a></li>
+                                    <li><a href="../Pages/about.html#about-contact">Get in touch</a></li>
+                                    <li><a href="../Pages/about.html#about-visit">Find us</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-hours">
+                                <h3>Opening hours</h3>
+                                <p><span>Mon – Thu</span> 12:00 – 22:00</p>
+                                <p><span>Fri – Sat</span> 12:00 – 23:00</p>
+                                <p><span>Sunday</span> 13:00 – 21:00</p>
+                                <a class="mega-link" href="https://www.google.com/maps/search/?api=1&query=Denny+Street,+Tralee,+Co.+Kerry,+Ireland" target="_blank" rel="noopener">Get directions →</a>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <a id="cart" href="../Pages/checkout.html">
+                <span>Basket(4)</span>
+                <img src="../Icons/basket.svg" alt="shopping basket" width="36">
+            </a>
+        </div>
+    </header>
+    <div id="sub-header">
+        <nav id="category-bar" class="sub-bar">
+            <ul>
+                <li><a href="../Pages/menu.html">All dishes</a></li>
+                <li><a href="../Pages/menu.html">Sushi & Rolls</a></li>
+                <li><a href="../Pages/menu.html">Starters</a></li>
+                <li><a href="../Pages/menu.html">Ramen & Wok</a></li>
+                <li><a href="../Pages/menu.html">Desserts</a></li>
+                <li><a href="../Pages/menu.html">Drinks</a></li>
+                <li class="has-mega">
+                    <button class="mega-toggle" type="button">Dietary<img src="../Icons/arrow-down.svg" alt="" width="24"></button>
+                    <div class="mega-menu" id="dietary-menu">
+                        <ul>
+                            <li><a href="../Pages/menu.html">Vegetarian</a></li>
+                            <li><a href="../Pages/menu.html">Vegan</a></li>
+                            <li><a href="../Pages/menu.html">Gluten-free</a></li>
+                            <li><a href="../Pages/menu.html">Spicy</a></li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+        <nav id="about-bar" class="sub-bar">
+            <ul>
+                <li class="has-mega">
+                    <button class="mega-toggle" type="button">More<img src="../Icons/arrow-down.svg" alt="" width="24"></button>
+                    <div class="mega-menu" id="about-bar-menu">
+                        <div class="mega-discover">
+                            <h3>Discover</h3>
+                            <ul>
+                                <li><a href="../Pages/about.html">About us</a></li>
+                                <li><a href="../Pages/book.html">Book a table</a></li>
+                                <li><a href="../index.html#about-us">Our story</a></li>
+                                <li><a href="../Pages/about.html#about-contact">Get in touch</a></li>
+                                <li><a href="../Pages/about.html#about-visit">Find us</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-hours">
+                            <h3>Opening hours</h3>
+                            <p><span>Mon – Thu</span> 12:00 – 22:00</p>
+                            <p><span>Fri – Sat</span> 12:00 – 23:00</p>
+                            <p><span>Sunday</span> 13:00 – 21:00</p>
+                            <a class="mega-link" href="https://www.google.com/maps/search/?api=1&query=Denny+Street,+Tralee,+Co.+Kerry,+Ireland" target="_blank" rel="noopener">Get directions →</a>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </div>
 
     <main>
         <section id="search-options">
-            <input type="search" id="search-bar" placeholder="Search..." aria-label="Search the menu">
+            <input type="search" id="search-bar" placeholder="Search...">
             <fieldset id="search-categories">
                 <legend>Categories</legend>
                 <div id="category-buttons">
@@ -70,44 +187,943 @@
         </section>
 
         <section id="menu">
-            <div id="menu-items"></div>
-            <dialog id="menu-summary" aria-labelledby="order-title">
+            <div id="menu-items">
+                <section class="menu-section">
+                    <h2>sushi</h2>
+                    <div class="menu-section-items">
+                    <a class="menu-item" href="Products/classic-set.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Sushi/classic-set.webp" type="image/webp">
+                                <img src="../Images/Products/Sushi/classic-set.png" alt="Classic Set">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Classic Set</h3>
+                            <p>24 pieces: 8 salmon nigiri, 4 tuna nigiri, 6 California rolls and 6 cucumber maki.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€24.90</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/salmon-lovers-set.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Sushi/salmon-lovers-set.webp" type="image/webp">
+                                <img src="../Images/Products/Sushi/salmon-lovers-set.png" alt="Salmon Lovers Set">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Salmon Lovers Set</h3>
+                            <p>26 pieces: 8 salmon nigiri, 6 seared salmon nigiri, 6 salmon avocado rolls and 6 salmon maki.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€29.90</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/spicy-set.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Sushi/spicy-set.webp" type="image/webp">
+                                <img src="../Images/Products/Sushi/spicy-set.png" alt="Spicy Set">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Spicy Set</h3>
+                            <p>28 pieces: 7 spicy tuna rolls, 7 spicy salmon rolls, 7 baked rolls and 7 crispy shrimp rolls.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€29.90</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/unagi-set.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Sushi/unagi-set.webp" type="image/webp">
+                                <img src="../Images/Products/Sushi/unagi-set.png" alt="Unagi Set">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Unagi Set</h3>
+                            <p>24 pieces: 12 rolls topped with glazed eel and 12 topped with avocado, all with cream cheese and cucumber.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€28.90</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/baked-set.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Sushi/baked-set.webp" type="image/webp">
+                                <img src="../Images/Products/Sushi/baked-set.png" alt="Baked Set">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Baked Set</h3>
+                            <p>28 pieces: 14 baked rolls on nori and 14 on sesame rice, with a creamy spicy topping, spring onion and eel sauce.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€29.90</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/hosomaki-mix.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Sushi/hosomaki-mix.webp" type="image/webp">
+                                <img src="../Images/Products/Sushi/hosomaki-mix.png" alt="Hosomaki Mix">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Hosomaki Mix</h3>
+                            <p>32 pieces: small nori rolls with 8 cucumber, 8 tuna, 8 salmon and 8 shrimp.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€24.90</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/teriyaki-chicken-set.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Sushi/teriyaki-chicken-set.webp" type="image/webp">
+                                <img src="../Images/Products/Sushi/teriyaki-chicken-set.png" alt="Teriyaki Chicken Set">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Teriyaki Chicken Set</h3>
+                            <p>28 pieces: 7 teriyaki chicken rolls, 7 crispy chicken katsu rolls, 7 chicken and avocado rolls and 7 chicken and mango rolls.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€27.90</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/tropical-set.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Sushi/tropical-set.webp" type="image/webp">
+                                <img src="../Images/Products/Sushi/tropical-set.png" alt="Tropical Set">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Tropical Set</h3>
+                            <p>32 pieces: 16 rolls topped with salmon and mango and 16 topped with mango, with cream cheese and cucumber.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€34.90</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/seared-salmon-set.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Sushi/seared-salmon-set.webp" type="image/webp">
+                                <img src="../Images/Products/Sushi/seared-salmon-set.png" alt="Seared Salmon Set">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Seared Salmon Set</h3>
+                            <p>24 pieces: 12 rolls topped with torched salmon and a creamy sauce, 6 seared salmon nigiri and 6 rolls with spring onion.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€27.90</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/seared-beef-set.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Sushi/seared-beef-set.webp" type="image/webp">
+                                <img src="../Images/Products/Sushi/seared-beef-set.png" alt="Seared Beef Set">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Seared Beef Set</h3>
+                            <p>24 pieces: 12 rolls topped with seared beef and crispy onion, 6 seared beef nigiri and 6 rolls with beef and asparagus.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€34.90</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/dragon-tempura-set.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Sushi/dragon-tempura-set.webp" type="image/webp">
+                                <img src="../Images/Products/Sushi/dragon-tempura-set.png" alt="Dragon & Tempura Set">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Dragon & Tempura Set</h3>
+                            <p>36 pieces: 12 dragon rolls with eel and avocado, 12 shrimp tempura rolls and 12 crunchy salmon rolls.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€38.90</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/crunchy-tempura-set.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Sushi/crunchy-tempura-set.webp" type="image/webp">
+                                <img src="../Images/Products/Sushi/crunchy-tempura-set.png" alt="Crunchy Tempura Set">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Crunchy Tempura Set</h3>
+                            <p>36 pieces: 12 glazed eel rolls, 12 shrimp tempura rolls and 12 crunchy salmon rolls.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€36.90</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    </div>
+                </section>
+                <section class="menu-section">
+                    <h2>starters</h2>
+                    <div class="menu-section-items">
+                    <a class="menu-item" href="Products/edamame.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Starters/edamame.webp" type="image/webp">
+                                <img src="../Images/Products/Starters/edamame.png" alt="Edamame">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Edamame</h3>
+                            <p>Steamed young soybeans in the pod, finished with flaky sea salt.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€4.50</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/chicken-karaage.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Starters/chicken-karaage.webp" type="image/webp">
+                                <img src="../Images/Products/Starters/chicken-karaage.png" alt="Chicken Karaage">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Chicken Karaage</h3>
+                            <p>Crispy Japanese fried chicken, served with a lemon wedge and Japanese mayo.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€7.90</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/takoyaki.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Starters/takoyaki.webp" type="image/webp">
+                                <img src="../Images/Products/Starters/takoyaki.png" alt="Takoyaki">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Takoyaki</h3>
+                            <p>6 octopus balls with takoyaki sauce, mayo, bonito flakes and nori.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€7.50</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/agedashi-tofu.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Starters/agedashi-tofu.webp" type="image/webp">
+                                <img src="../Images/Products/Starters/agedashi-tofu.png" alt="Agedashi Tofu">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Agedashi Tofu</h3>
+                            <p>Lightly fried tofu in warm dashi broth with grated daikon, spring onion and bonito flakes.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€6.50</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/miso-soup.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Starters/miso-soup.webp" type="image/webp">
+                                <img src="../Images/Products/Starters/miso-soup.png" alt="Miso Soup">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Miso Soup</h3>
+                            <p>Traditional miso broth with tofu, wakame seaweed and spring onion.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€3.90</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/wakame-salad.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Starters/wakame-salad.webp" type="image/webp">
+                                <img src="../Images/Products/Starters/wakame-salad.png" alt="Wakame Salad">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Wakame Salad</h3>
+                            <p>Marinated seaweed salad with sesame seeds and a touch of chili.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€5.50</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/shrimp-tempura.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Starters/shrimp-tempura.webp" type="image/webp">
+                                <img src="../Images/Products/Starters/shrimp-tempura.png" alt="Shrimp Tempura">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Shrimp Tempura</h3>
+                            <p>4 crispy tempura shrimp with tentsuyu dipping sauce and grated daikon.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€8.90</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    </div>
+                </section>
+                <section class="menu-section">
+                    <h2>ramen</h2>
+                    <div class="menu-section-items">
+                    <a class="menu-item" href="Products/tonkotsu-ramen.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Ramen/tonkotsu-ramen.webp" type="image/webp">
+                                <img src="../Images/Products/Ramen/tonkotsu-ramen.png" alt="Tonkotsu Ramen">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Tonkotsu Ramen</h3>
+                            <p>Rich pork bone broth with chashu pork, soft-boiled eggs, nori and spring onion.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€13.50</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/spicy-miso-ramen.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Ramen/spicy-miso-ramen.webp" type="image/webp">
+                                <img src="../Images/Products/Ramen/spicy-miso-ramen.png" alt="Spicy Miso Ramen">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Spicy Miso Ramen</h3>
+                            <p>Fiery miso broth with chilli oil, minced pork, sweetcorn and spring onion.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€13.00</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/shoyu-chicken-ramen.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Ramen/shoyu-chicken-ramen.webp" type="image/webp">
+                                <img src="../Images/Products/Ramen/shoyu-chicken-ramen.png" alt="Shoyu Chicken Ramen">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Shoyu Chicken Ramen</h3>
+                            <p>Clear soy broth with sliced chicken, bamboo shoots, a soft-boiled egg and nori.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€12.50</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/tantanmen.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Ramen/tantanmen.webp" type="image/webp">
+                                <img src="../Images/Products/Ramen/tantanmen.png" alt="Tantanmen">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Tantanmen</h3>
+                            <p>Creamy sesame and chilli broth with minced pork, bok choy and spring onion.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€13.50</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/veggie-miso-ramen.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Ramen/veggie-miso-ramen.webp" type="image/webp">
+                                <img src="../Images/Products/Ramen/veggie-miso-ramen.png" alt="Veggie Miso Ramen">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Veggie Miso Ramen</h3>
+                            <p>Plant-based miso broth with tofu, spinach, shiitake mushrooms and sweetcorn.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€12.00</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/vegan-mushroom-ramen.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Ramen/vegan-mushroom-ramen.webp" type="image/webp">
+                                <img src="../Images/Products/Ramen/vegan-mushroom-ramen.png" alt="Vegan Mushroom Ramen">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Vegan Mushroom Ramen</h3>
+                            <p>Dark shiitake broth with mushrooms, tofu cubes and spring onion.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€12.50</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    </div>
+                </section>
+                <section class="menu-section">
+                    <h2>desserts</h2>
+                    <div class="menu-section-items">
+                    <a class="menu-item" href="Products/strawberry-daifuku.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Desserts/strawberry-daifuku.webp" type="image/webp">
+                                <img src="../Images/Products/Desserts/strawberry-daifuku.png" alt="Strawberry Daifuku">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Strawberry Daifuku</h3>
+                            <p>Soft rice cake filled with sweet bean paste and a whole strawberry.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€5.50</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/mitarashi-dango.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Desserts/mitarashi-dango.webp" type="image/webp">
+                                <img src="../Images/Products/Desserts/mitarashi-dango.png" alt="Mitarashi Dango">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Mitarashi Dango</h3>
+                            <p>Three chewy rice dumplings on a skewer with a sweet soy glaze.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€4.80</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/souffle-pancakes.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Desserts/souffle-pancakes.webp" type="image/webp">
+                                <img src="../Images/Products/Desserts/souffle-pancakes.png" alt="Soufflé Pancakes">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Soufflé Pancakes</h3>
+                            <p>Fluffy Japanese pancakes with butter and maple syrup.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€7.50</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/matcha-roll-cake.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Desserts/matcha-roll-cake.webp" type="image/webp">
+                                <img src="../Images/Products/Desserts/matcha-roll-cake.png" alt="Matcha Roll Cake">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Matcha Roll Cake</h3>
+                            <p>Light sponge roll filled with matcha cream.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€5.80</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/matcha-parfait.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Desserts/matcha-parfait.webp" type="image/webp">
+                                <img src="../Images/Products/Desserts/matcha-parfait.png" alt="Matcha Parfait">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Matcha Parfait</h3>
+                            <p>Matcha ice cream, red bean, whipped cream and mochi in a tall glass.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€7.90</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/coconut-mango-pudding.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Desserts/coconut-mango-pudding.webp" type="image/webp">
+                                <img src="../Images/Products/Desserts/coconut-mango-pudding.png" alt="Coconut Mango Pudding">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Coconut Mango Pudding</h3>
+                            <p>Silky coconut pudding topped with fresh mango.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€5.50</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/caramel-purin.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Desserts/caramel-purin.webp" type="image/webp">
+                                <img src="../Images/Products/Desserts/caramel-purin.png" alt="Caramel Purin">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Caramel Purin</h3>
+                            <p>Classic Japanese custard pudding with caramel sauce.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€4.80</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/yuzu-jelly-cup.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Desserts/yuzu-jelly-cup.webp" type="image/webp">
+                                <img src="../Images/Products/Desserts/yuzu-jelly-cup.png" alt="Yuzu Jelly Cup">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Yuzu Jelly Cup</h3>
+                            <p>Light citrus jelly with fresh orange and yuzu peel.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€4.50</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    </div>
+                </section>
+                <section class="menu-section">
+                    <h2>drinks</h2>
+                    <div class="menu-section-items">
+                    <a class="menu-item" href="Products/green-tea.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Drinks/green-tea.webp" type="image/webp">
+                                <img src="../Images/Products/Drinks/green-tea.png" alt="Green Tea">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Green Tea</h3>
+                            <p>Chilled Japanese green tea with a fresh, grassy taste.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€3.20</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/matcha-latte.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Drinks/matcha-latte.webp" type="image/webp">
+                                <img src="../Images/Products/Drinks/matcha-latte.png" alt="Matcha Latte">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Matcha Latte</h3>
+                            <p>Smooth matcha green tea blended with milk.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€4.50</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/ramune.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Drinks/ramune.webp" type="image/webp">
+                                <img src="../Images/Products/Drinks/ramune.png" alt="Ramune">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Ramune</h3>
+                            <p>Classic Japanese lemon-lime soda with a refreshing fizz.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€3.50</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/iced-jasmine-tea.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Drinks/iced-jasmine-tea.webp" type="image/webp">
+                                <img src="../Images/Products/Drinks/iced-jasmine-tea.png" alt="Iced Jasmine Tea">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Iced Jasmine Tea</h3>
+                            <p>Chilled jasmine tea, lightly sweetened.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€3.50</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/yuzu-lemonade.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Drinks/yuzu-lemonade.webp" type="image/webp">
+                                <img src="../Images/Products/Drinks/yuzu-lemonade.png" alt="Yuzu Lemonade">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Yuzu Lemonade</h3>
+                            <p>Zesty lemonade made with Japanese yuzu citrus.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€4.00</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/spicy-ginger-soda.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Drinks/spicy-ginger-soda.webp" type="image/webp">
+                                <img src="../Images/Products/Drinks/spicy-ginger-soda.png" alt="Spicy Ginger Soda">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Spicy Ginger Soda</h3>
+                            <p>Fresh ginger soda with a chilli kick.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€3.80</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/peach-oolong-tea.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Drinks/peach-oolong-tea.webp" type="image/webp">
+                                <img src="../Images/Products/Drinks/peach-oolong-tea.png" alt="Peach Oolong Tea">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Peach Oolong Tea</h3>
+                            <p>Iced oolong tea with sweet white peach.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€3.90</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/hojicha-cold-brew.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Drinks/hojicha-cold-brew.webp" type="image/webp">
+                                <img src="../Images/Products/Drinks/hojicha-cold-brew.png" alt="Hojicha Cold Brew">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Hojicha Cold Brew</h3>
+                            <p>Chilled roasted green tea with a smooth, nutty taste.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€3.80</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/plum-soda.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Drinks/plum-soda.webp" type="image/webp">
+                                <img src="../Images/Products/Drinks/plum-soda.png" alt="Plum Soda">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Plum Soda</h3>
+                            <p>Sparkling ume plum soda, sweet, floral and tangy.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€3.90</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/lychee-soda.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Drinks/lychee-soda.webp" type="image/webp">
+                                <img src="../Images/Products/Drinks/lychee-soda.png" alt="Lychee Soda">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Lychee Soda</h3>
+                            <p>Sparkling lychee drink with a light floral sweetness.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€3.90</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    <a class="menu-item" href="Products/melon-soda.html">
+                        <div class="menu-item-media">
+                            <picture>
+                                <source srcset="../Images/Products/Drinks/melon-soda.webp" type="image/webp">
+                                <img src="../Images/Products/Drinks/melon-soda.png" alt="Melon Soda">
+                            </picture>
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Melon Soda</h3>
+                            <p>Bright green melon soda, sweet and fizzy.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <span>€3.90</span>
+                            <span class="add-button">
+                                <img src="../Icons/plus.svg" alt="" width="16">
+                            </span>
+                        </div>
+                    </a>
+                    </div>
+                </section>
+            </div>
+            <div id="menu-summary">
                 <div id="order-header">
                     <h1 id="order-title">Your order</h1>
-                    <button id="order-close" type="button" aria-label="Close order"><img src="../Icons/close.svg" alt="" width="20"></button>
+                    <button id="order-close" type="button"><img src="../Icons/close.svg" alt="" width="20"></button>
                 </div>
-                <div id="order-items"></div>
+                <div id="order-items">
+                    <div class="order-item">
+                        <picture>
+                            <source srcset="../Images/Products/Sushi/classic-set.webp" type="image/webp">
+                            <img src="../Images/Products/Sushi/classic-set.png" alt="">
+                        </picture>
+                        <div class="order-item-data">
+                            <span class="order-item-name" title="Classic Set">Classic Set</span>
+                            <span class="order-item-price">€24.90</span>
+                            <div class="order-item-footer">
+                                <div class="order-item-quantity">
+                                    <button class="quantity-button" type="button">−</button>
+                                    <span>1</span>
+                                    <button class="quantity-button" type="button">+</button>
+                                </div>
+                                <span class="order-item-total">€24.90</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="order-item">
+                        <picture>
+                            <source srcset="../Images/Products/Ramen/spicy-miso-ramen.webp" type="image/webp">
+                            <img src="../Images/Products/Ramen/spicy-miso-ramen.png" alt="">
+                        </picture>
+                        <div class="order-item-data">
+                            <span class="order-item-name" title="Spicy Miso Ramen">Spicy Miso Ramen</span>
+                            <span class="order-item-price">€13.00</span>
+                            <div class="order-item-footer">
+                                <div class="order-item-quantity">
+                                    <button class="quantity-button" type="button">−</button>
+                                    <span>1</span>
+                                    <button class="quantity-button" type="button">+</button>
+                                </div>
+                                <span class="order-item-total">€13.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="order-item">
+                        <picture>
+                            <source srcset="../Images/Products/Drinks/matcha-latte.webp" type="image/webp">
+                            <img src="../Images/Products/Drinks/matcha-latte.png" alt="">
+                        </picture>
+                        <div class="order-item-data">
+                            <span class="order-item-name" title="Matcha Latte">Matcha Latte</span>
+                            <span class="order-item-price">€4.50</span>
+                            <div class="order-item-footer">
+                                <div class="order-item-quantity">
+                                    <button class="quantity-button" type="button">−</button>
+                                    <span>2</span>
+                                    <button class="quantity-button" type="button">+</button>
+                                </div>
+                                <span class="order-item-total">€9.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
                 <button id="order-clear" type="button">Clear order</button>
                 <hr>
                 <div id="order-subtotal">
-                    <span id="subtotal-price">€0.00</span>
+                    <span id="subtotal-price">€46.90</span>
                 </div>
                 <p>Delivery and offers are calculated at checkout</p>
                 <a id="checkout-button" href="checkout.html">Checkout</a>
-            </dialog>
+            </div>
         </section>
     </main>
 
-    <button id="order-bar" type="button" aria-haspopup="dialog">
-        <span id="order-bar-label">View order · 0 items</span>
-        <span id="order-bar-total">€0.00</span>
+    <button id="order-bar" type="button">
+        <span id="order-bar-label">View order · 4 items</span>
+        <span id="order-bar-total">€46.90</span>
     </button>
 
-    <site-footer root="../"></site-footer>
+    <footer>
+        <span id="footer-logo">umochi</span>
 
-    <button id="to-top" aria-label="Back to top">
-        <img src="../Icons/arrow-up.svg" alt="" width="24">
-    </button>
+        <nav id="footer-nav">
+            <h3>Explore</h3>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li>
+                    <a href="../Pages/menu.html">Menu</a>
+                    <ul>
+                        <li><a href="../Pages/menu.html">Sushi</a></li>
+                        <li><a href="../Pages/menu.html">Starters</a></li>
+                        <li><a href="../Pages/menu.html">Ramen</a></li>
+                        <li><a href="../Pages/menu.html">Desserts</a></li>
+                        <li><a href="../Pages/menu.html">Drinks</a></li>
+                    </ul>
+                </li>
+                <li><a href="../Pages/about.html">About</a></li>
+                <li><a href="../Pages/book.html">Book a table</a></li>
+                <li><a href="../Pages/checkout.html">Basket</a></li>
+                <li><a href="../Pages/sitemap.html">Sitemap</a></li>
+            </ul>
+        </nav>
 
-    <script src="../Components/Header.js"></script>
-    <script src="../Components/Footer.js"></script>
-    <script src="../Scripts/hamburger-button.js"></script>
-    <script src="../Scripts/to-top.js"></script>
-    <script src="../Data/productsDB.js"></script>
-    <script src="../Scripts/cart-data.js"></script>
-    <script src="../Scripts/mini-basket.js"></script>
-    <script src="../Scripts/toast.js"></script>
-    <script src="../Scripts/order-items.js"></script>
-    <script src="../Scripts/menu-page.js"></script>
+        <div id="footer-contact">
+            <h3>Contact</h3>
+            <address>
+                <a href="mailto:T00305258@mymtu.ie">support@umochi.ie</a>
+                <a href="tel:+15550123456">+1 (555) 012-3456</a>
+            </address>
+        </div>
+
+        <div id="footer-hours">
+            <h3>Opening hours</h3>
+            <p><span>Mon – Thu</span> 12:00 – 22:00</p>
+            <p><span>Fri – Sat</span> 12:00 – 23:00</p>
+            <p><span>Sunday</span> 13:00 – 21:00</p>
+        </div>
+
+        <p id="footer-copyright"><a id="back-to-top" href="#" title="Back to top"><img src="../Icons/arrow-up.svg" alt="Back to top" width="20"></a>&copy; 2026 Umochi. All rights reserved.</p>
+    </footer>
+
 </body>
 </html>

@@ -4,22 +4,139 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Umochi - Checkout</title>
+  <title>Umochi</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
   <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
 </head>
 
 <body>
-    <site-header root="../"></site-header>
+    <header>
+        <a id="logo" href="../index.html">
+            <img src="../Icons/logo.svg" alt="umochi logo" width="24">
+            <span>umochi</span>
+        </a>
+        <input type="checkbox" id="menu-check" class="visually-hidden">
+        <label id="menu-toggle" for="menu-check">
+            <img src="../Icons/menu.svg" alt="" width="24">
+        </label>
+        <div id="menu-dropdown">
+            <nav>
+                <ul id="nav-links">
+                    <li class="has-mega nav-menu">
+                        <input type="checkbox" id="menu-menu-check" class="mega-check visually-hidden">
+                        <label class="mega-toggle" for="menu-menu-check">Menu<img src="../Icons/arrow-down.svg" alt="" width="24"></label>
+                        <div class="mega-menu" id="menu-menu">
+                            <div id="mega-dishes">
+                                <h3>Dishes</h3>
+                                <ul>
+                                    <li><a href="../Pages/menu.html">Sushi & Rolls</a></li>
+                                    <li><a href="../Pages/menu.html">Starters</a></li>
+                                    <li><a href="../Pages/menu.html">Ramen & Wok</a></li>
+                                    <li><a href="../Pages/menu.html">Desserts</a></li>
+                                    <li><a href="../Pages/menu.html">Drinks</a></li>
+                                </ul>
+                                <a class="mega-link" href="../Pages/menu.html">All dishes →</a>
+                            </div>
+                            <div id="mega-dietary">
+                                <h3>Dietary</h3>
+                                <ul>
+                                    <li><a href="../Pages/menu.html">Vegetarian</a></li>
+                                    <li><a href="../Pages/menu.html">Vegan</a></li>
+                                    <li><a href="../Pages/menu.html">Gluten-free</a></li>
+                                    <li><a href="../Pages/menu.html">Spicy</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="has-mega nav-about">
+                        <input type="checkbox" id="about-menu-check" class="mega-check visually-hidden">
+                        <label class="mega-toggle" for="about-menu-check">More<img src="../Icons/arrow-down.svg" alt="" width="24"></label>
+                        <div class="mega-menu" id="about-menu">
+                            <div class="mega-discover">
+                                <h3>Discover</h3>
+                                <ul>
+                                    <li><a href="../Pages/about.html">About us</a></li>
+                                    <li><a href="../Pages/book.html">Book a table</a></li>
+                                    <li><a href="../index.html#about-us">Our story</a></li>
+                                    <li><a href="../Pages/about.html#about-contact">Get in touch</a></li>
+                                    <li><a href="../Pages/about.html#about-visit">Find us</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-hours">
+                                <h3>Opening hours</h3>
+                                <p><span>Mon – Thu</span> 12:00 – 22:00</p>
+                                <p><span>Fri – Sat</span> 12:00 – 23:00</p>
+                                <p><span>Sunday</span> 13:00 – 21:00</p>
+                                <a class="mega-link" href="https://www.google.com/maps/search/?api=1&query=Denny+Street,+Tralee,+Co.+Kerry,+Ireland" target="_blank" rel="noopener">Get directions →</a>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <a id="cart" href="../Pages/checkout.html">
+                <span>Basket(4)</span>
+                <img src="../Icons/basket.svg" alt="shopping basket" width="36">
+            </a>
+        </div>
+    </header>
+    <div id="sub-header">
+        <nav id="category-bar" class="sub-bar">
+            <ul>
+                <li><a href="../Pages/menu.html">All dishes</a></li>
+                <li><a href="../Pages/menu.html">Sushi & Rolls</a></li>
+                <li><a href="../Pages/menu.html">Starters</a></li>
+                <li><a href="../Pages/menu.html">Ramen & Wok</a></li>
+                <li><a href="../Pages/menu.html">Desserts</a></li>
+                <li><a href="../Pages/menu.html">Drinks</a></li>
+                <li class="has-mega">
+                    <button class="mega-toggle" type="button">Dietary<img src="../Icons/arrow-down.svg" alt="" width="24"></button>
+                    <div class="mega-menu" id="dietary-menu">
+                        <ul>
+                            <li><a href="../Pages/menu.html">Vegetarian</a></li>
+                            <li><a href="../Pages/menu.html">Vegan</a></li>
+                            <li><a href="../Pages/menu.html">Gluten-free</a></li>
+                            <li><a href="../Pages/menu.html">Spicy</a></li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+        <nav id="about-bar" class="sub-bar">
+            <ul>
+                <li class="has-mega">
+                    <button class="mega-toggle" type="button">More<img src="../Icons/arrow-down.svg" alt="" width="24"></button>
+                    <div class="mega-menu" id="about-bar-menu">
+                        <div class="mega-discover">
+                            <h3>Discover</h3>
+                            <ul>
+                                <li><a href="../Pages/about.html">About us</a></li>
+                                <li><a href="../Pages/book.html">Book a table</a></li>
+                                <li><a href="../index.html#about-us">Our story</a></li>
+                                <li><a href="../Pages/about.html#about-contact">Get in touch</a></li>
+                                <li><a href="../Pages/about.html#about-visit">Find us</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-hours">
+                            <h3>Opening hours</h3>
+                            <p><span>Mon – Thu</span> 12:00 – 22:00</p>
+                            <p><span>Fri – Sat</span> 12:00 – 23:00</p>
+                            <p><span>Sunday</span> 13:00 – 21:00</p>
+                            <a class="mega-link" href="https://www.google.com/maps/search/?api=1&query=Denny+Street,+Tralee,+Co.+Kerry,+Ireland" target="_blank" rel="noopener">Get directions →</a>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </div>
 
     <main id="checkout">
         <h1 id="checkout-title">Checkout</h1>
 
         <form id="checkout-form">
             <div id="checkout-fields">
-                <section class="checkout-card" aria-labelledby="details-title">
+                <section class="checkout-card">
                     <h2 id="details-title">Your details</h2>
                     <fieldset class="checkout-options">
                         <legend>Order type</legend>
@@ -35,48 +152,48 @@
                     <div class="field-row">
                     <div class="field">
                         <label for="first-name">First name</label>
-                        <input type="text" id="first-name" name="first-name" autocomplete="given-name" required placeholder="John">
+                        <input type="text" id="first-name" name="first-name" required placeholder="John">
                     </div>
                     <div class="field">
                         <label for="last-name">Last name</label>
-                        <input type="text" id="last-name" name="last-name" autocomplete="family-name" required placeholder="Doe">
+                        <input type="text" id="last-name" name="last-name" required placeholder="Doe">
                     </div>
                     </div>
                     <div class="field-row">
                     <div class="field">
                         <label for="phone">Phone</label>
-                        <input type="tel" id="phone" name="phone" autocomplete="tel" required placeholder="085 123 4567">
+                        <input type="tel" id="phone" name="phone" required placeholder="085 123 4567">
                     </div>
                     </div>
                 </section>
 
-                <section id="address-card" class="checkout-card" aria-labelledby="address-title">
+                <section id="address-card" class="checkout-card">
                     <h2 id="address-title">Delivery address</h2>
                     <div class="field-row">
                     <div class="field">
                         <label for="street">Street</label>
-                        <input type="text" id="street" name="street" autocomplete="address-line1" placeholder="Denny Street">
+                        <input type="text" id="street" name="street" placeholder="Denny Street">
                     </div>
                     <div class="field">
                         <label for="house">House or apartment</label>
-                        <input type="text" id="house" name="house" autocomplete="address-line2" placeholder="Apt 4B">
+                        <input type="text" id="house" name="house" placeholder="Apt 4B">
                     </div>
                     </div>
                     <div class="field-row field-row-single">
                     <div class="field">
                         <label for="city">City</label>
-                        <input type="text" id="city" name="city" autocomplete="address-level2" placeholder="Tralee">
+                        <input type="text" id="city" name="city" placeholder="Tralee">
                     </div>
                     </div>
                     <div class="field-row field-row-single">
                     <div class="field">
                         <label for="eircode">Eircode</label>
-                        <input type="text" id="eircode" name="eircode" autocomplete="postal-code" placeholder="V92 X123">
+                        <input type="text" id="eircode" name="eircode" placeholder="V92 X123">
                     </div>
                     </div>
                 </section>
 
-                <section class="checkout-card" aria-labelledby="payment-title">
+                <section class="checkout-card">
                     <h2 id="payment-title">Payment</h2>
                     <fieldset class="checkout-options">
                         <legend class="visually-hidden">Payment method</legend>
@@ -93,32 +210,66 @@
                         <div class="field-row field-row-single">
                             <div class="field">
                                 <label for="card-number">Card number</label>
-                                <input type="text" id="card-number" inputmode="numeric" autocomplete="cc-number" placeholder="1234 1234 1234 1234" maxlength="19">
+                                <input type="text" id="card-number" inputmode="numeric" placeholder="1234 1234 1234 1234" maxlength="19">
                             </div>
                         </div>
                         <div class="field-row">
                             <div class="field">
                                 <label for="card-expiry">Expiry date</label>
-                                <input type="text" id="card-expiry" inputmode="numeric" autocomplete="cc-exp" placeholder="MM / YY" maxlength="7">
+                                <input type="text" id="card-expiry" inputmode="numeric" placeholder="MM / YY" maxlength="7">
                             </div>
                             <div class="field">
                                 <label for="card-cvv">CVV</label>
-                                <input type="text" id="card-cvv" inputmode="numeric" autocomplete="cc-csc" placeholder="123" maxlength="4">
+                                <input type="text" id="card-cvv" inputmode="numeric" placeholder="123" maxlength="4">
                             </div>
                         </div>
                     </div>
                 </section>
             </div>
 
-            <aside id="order-summary" aria-labelledby="summary-title">
+            <aside id="order-summary">
                 <h2 id="summary-title">Your order</h2>
 
-                <ul id="summary-items"></ul>
+                <ul id="summary-items">
+                    <li class="summary-item">
+                        <picture>
+                            <source srcset="../Images/Products/Sushi/classic-set.webp" type="image/webp">
+                            <img src="../Images/Products/Sushi/classic-set.png" alt="" width="800" height="800">
+                        </picture>
+                        <div class="summary-item-info">
+                            <span class="summary-item-name">Classic Set</span>
+                            <span class="summary-item-meta">×1</span>
+                        </div>
+                        <span class="summary-item-price">€24.90</span>
+                    </li>
+                    <li class="summary-item">
+                        <picture>
+                            <source srcset="../Images/Products/Ramen/spicy-miso-ramen.webp" type="image/webp">
+                            <img src="../Images/Products/Ramen/spicy-miso-ramen.png" alt="" width="800" height="800">
+                        </picture>
+                        <div class="summary-item-info">
+                            <span class="summary-item-name">Spicy Miso Ramen</span>
+                            <span class="summary-item-meta">×1</span>
+                        </div>
+                        <span class="summary-item-price">€13.00</span>
+                    </li>
+                    <li class="summary-item">
+                        <picture>
+                            <source srcset="../Images/Products/Drinks/matcha-latte.webp" type="image/webp">
+                            <img src="../Images/Products/Drinks/matcha-latte.png" alt="" width="800" height="800">
+                        </picture>
+                        <div class="summary-item-info">
+                            <span class="summary-item-name">Matcha Latte</span>
+                            <span class="summary-item-meta">×2</span>
+                        </div>
+                        <span class="summary-item-price">€9.00</span>
+                    </li>
+                </ul>
 
                 <div class="field">
                     <label for="promo">Promo code</label>
                     <div id="promo-row">
-                        <input type="text" id="promo" name="promo" autocomplete="off" placeholder="Enter code">
+                        <input type="text" id="promo" name="promo" placeholder="Enter code">
                         <button id="promo-apply" type="button">Apply</button>
                     </div>
                 </div>
@@ -126,11 +277,11 @@
                 <dl id="summary-totals">
                     <div>
                         <dt>Subtotal</dt>
-                        <dd id="summary-subtotal">€0.00</dd>
+                        <dd id="summary-subtotal">€46.90</dd>
                     </div>
                     <div>
                         <dt>Delivery</dt>
-                        <dd id="summary-delivery">€0.00</dd>
+                        <dd id="summary-delivery">€2.50</dd>
                     </div>
                     <div>
                         <dt>Discount</dt>
@@ -138,7 +289,7 @@
                     </div>
                     <div class="summary-total">
                         <dt>Total</dt>
-                        <dd id="summary-total">€0.00</dd>
+                        <dd id="summary-total">€49.40</dd>
                     </div>
                 </dl>
 
@@ -148,20 +299,47 @@
         </form>
     </main>
 
-    <site-footer root="../"></site-footer>
+    <footer>
+        <span id="footer-logo">umochi</span>
 
-    <button id="to-top" aria-label="Back to top">
-        <img src="../Icons/arrow-up.svg" alt="" width="24">
-    </button>
+        <nav id="footer-nav">
+            <h3>Explore</h3>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li>
+                    <a href="../Pages/menu.html">Menu</a>
+                    <ul>
+                        <li><a href="../Pages/menu.html">Sushi</a></li>
+                        <li><a href="../Pages/menu.html">Starters</a></li>
+                        <li><a href="../Pages/menu.html">Ramen</a></li>
+                        <li><a href="../Pages/menu.html">Desserts</a></li>
+                        <li><a href="../Pages/menu.html">Drinks</a></li>
+                    </ul>
+                </li>
+                <li><a href="../Pages/about.html">About</a></li>
+                <li><a href="../Pages/book.html">Book a table</a></li>
+                <li><a href="../Pages/checkout.html">Basket</a></li>
+                <li><a href="../Pages/sitemap.html">Sitemap</a></li>
+            </ul>
+        </nav>
 
-    <script src="../Components/Header.js"></script>
-    <script src="../Components/Footer.js"></script>
-    <script src="../Scripts/hamburger-button.js"></script>
-    <script src="../Scripts/to-top.js"></script>
-    <script src="../Data/productsDB.js"></script>
-    <script src="../Scripts/cart-data.js"></script>
-    <script src="../Scripts/mini-basket.js"></script>
-    <script src="../Scripts/toast.js"></script>
-    <script src="../Scripts/checkout-page.js"></script>
+        <div id="footer-contact">
+            <h3>Contact</h3>
+            <address>
+                <a href="mailto:T00305258@mymtu.ie">support@umochi.ie</a>
+                <a href="tel:+15550123456">+1 (555) 012-3456</a>
+            </address>
+        </div>
+
+        <div id="footer-hours">
+            <h3>Opening hours</h3>
+            <p><span>Mon – Thu</span> 12:00 – 22:00</p>
+            <p><span>Fri – Sat</span> 12:00 – 23:00</p>
+            <p><span>Sunday</span> 13:00 – 21:00</p>
+        </div>
+
+        <p id="footer-copyright"><a id="back-to-top" href="#" title="Back to top"><img src="../Icons/arrow-up.svg" alt="Back to top" width="20"></a>&copy; 2026 Umochi. All rights reserved.</p>
+    </footer>
+
 </body>
 </html>

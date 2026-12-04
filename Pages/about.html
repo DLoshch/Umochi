@@ -4,18 +4,135 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Umochi - About</title>
+  <title>Umochi</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
   <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
 </head>
 
 <body>
-    <site-header root="../"></site-header>
+    <header>
+        <a id="logo" href="../index.html">
+            <img src="../Icons/logo.svg" alt="umochi logo" width="24">
+            <span>umochi</span>
+        </a>
+        <input type="checkbox" id="menu-check" class="visually-hidden">
+        <label id="menu-toggle" for="menu-check">
+            <img src="../Icons/menu.svg" alt="" width="24">
+        </label>
+        <div id="menu-dropdown">
+            <nav>
+                <ul id="nav-links">
+                    <li class="has-mega nav-menu">
+                        <input type="checkbox" id="menu-menu-check" class="mega-check visually-hidden">
+                        <label class="mega-toggle" for="menu-menu-check">Menu<img src="../Icons/arrow-down.svg" alt="" width="24"></label>
+                        <div class="mega-menu" id="menu-menu">
+                            <div id="mega-dishes">
+                                <h3>Dishes</h3>
+                                <ul>
+                                    <li><a href="../Pages/menu.html">Sushi & Rolls</a></li>
+                                    <li><a href="../Pages/menu.html">Starters</a></li>
+                                    <li><a href="../Pages/menu.html">Ramen & Wok</a></li>
+                                    <li><a href="../Pages/menu.html">Desserts</a></li>
+                                    <li><a href="../Pages/menu.html">Drinks</a></li>
+                                </ul>
+                                <a class="mega-link" href="../Pages/menu.html">All dishes →</a>
+                            </div>
+                            <div id="mega-dietary">
+                                <h3>Dietary</h3>
+                                <ul>
+                                    <li><a href="../Pages/menu.html">Vegetarian</a></li>
+                                    <li><a href="../Pages/menu.html">Vegan</a></li>
+                                    <li><a href="../Pages/menu.html">Gluten-free</a></li>
+                                    <li><a href="../Pages/menu.html">Spicy</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="has-mega nav-about">
+                        <input type="checkbox" id="about-menu-check" class="mega-check visually-hidden">
+                        <label class="mega-toggle" for="about-menu-check">More<img src="../Icons/arrow-down.svg" alt="" width="24"></label>
+                        <div class="mega-menu" id="about-menu">
+                            <div class="mega-discover">
+                                <h3>Discover</h3>
+                                <ul>
+                                    <li><a href="../Pages/about.html">About us</a></li>
+                                    <li><a href="../Pages/book.html">Book a table</a></li>
+                                    <li><a href="../index.html#about-us">Our story</a></li>
+                                    <li><a href="../Pages/about.html#about-contact">Get in touch</a></li>
+                                    <li><a href="../Pages/about.html#about-visit">Find us</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-hours">
+                                <h3>Opening hours</h3>
+                                <p><span>Mon – Thu</span> 12:00 – 22:00</p>
+                                <p><span>Fri – Sat</span> 12:00 – 23:00</p>
+                                <p><span>Sunday</span> 13:00 – 21:00</p>
+                                <a class="mega-link" href="https://www.google.com/maps/search/?api=1&query=Denny+Street,+Tralee,+Co.+Kerry,+Ireland" target="_blank" rel="noopener">Get directions →</a>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <a id="cart" href="../Pages/checkout.html">
+                <span>Basket(4)</span>
+                <img src="../Icons/basket.svg" alt="shopping basket" width="36">
+            </a>
+        </div>
+    </header>
+    <div id="sub-header">
+        <nav id="category-bar" class="sub-bar">
+            <ul>
+                <li><a href="../Pages/menu.html">All dishes</a></li>
+                <li><a href="../Pages/menu.html">Sushi & Rolls</a></li>
+                <li><a href="../Pages/menu.html">Starters</a></li>
+                <li><a href="../Pages/menu.html">Ramen & Wok</a></li>
+                <li><a href="../Pages/menu.html">Desserts</a></li>
+                <li><a href="../Pages/menu.html">Drinks</a></li>
+                <li class="has-mega">
+                    <button class="mega-toggle" type="button">Dietary<img src="../Icons/arrow-down.svg" alt="" width="24"></button>
+                    <div class="mega-menu" id="dietary-menu">
+                        <ul>
+                            <li><a href="../Pages/menu.html">Vegetarian</a></li>
+                            <li><a href="../Pages/menu.html">Vegan</a></li>
+                            <li><a href="../Pages/menu.html">Gluten-free</a></li>
+                            <li><a href="../Pages/menu.html">Spicy</a></li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+        <nav id="about-bar" class="sub-bar">
+            <ul>
+                <li class="has-mega">
+                    <button class="mega-toggle" type="button">More<img src="../Icons/arrow-down.svg" alt="" width="24"></button>
+                    <div class="mega-menu" id="about-bar-menu">
+                        <div class="mega-discover">
+                            <h3>Discover</h3>
+                            <ul>
+                                <li><a href="../Pages/about.html">About us</a></li>
+                                <li><a href="../Pages/book.html">Book a table</a></li>
+                                <li><a href="../index.html#about-us">Our story</a></li>
+                                <li><a href="../Pages/about.html#about-contact">Get in touch</a></li>
+                                <li><a href="../Pages/about.html#about-visit">Find us</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-hours">
+                            <h3>Opening hours</h3>
+                            <p><span>Mon – Thu</span> 12:00 – 22:00</p>
+                            <p><span>Fri – Sat</span> 12:00 – 23:00</p>
+                            <p><span>Sunday</span> 13:00 – 21:00</p>
+                            <a class="mega-link" href="https://www.google.com/maps/search/?api=1&query=Denny+Street,+Tralee,+Co.+Kerry,+Ireland" target="_blank" rel="noopener">Get directions →</a>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </div>
 
     <main id="about">
-        <section id="about-hero" aria-labelledby="about-title">
+        <section id="about-hero">
             <div id="about-hero-content">
                 <h1 id="about-title">Sushi and ramen on Denny Street</h1>
                 <p>Umochi is a family-owned restaurant in Tralee serving sushi, ramen and Japanese desserts, all made fresh.</p>
@@ -27,12 +144,13 @@
                     <img src="../Images/Restaurant/UmochiShopfrontWide.jpg" alt="Umochi restaurant on a canal lined with cherry blossoms" width="1920" height="1081">
                 </picture>
             </div>
+            <div id="about-hero-overlay"></div>
         </section>
 
-        <section aria-labelledby="pillars-title">
+        <section>
             <h2 id="pillars-title" class="visually-hidden">What we stand for</h2>
             <ol id="about-pillars">
-                <li>
+                <li class="first-item">
                     <h3>Fresh ingredients</h3>
                     <p>Chosen fresh, prepared the day you eat.</p>
                 </li>
@@ -47,22 +165,22 @@
             </ol>
         </section>
 
-        <section id="about-story" aria-labelledby="story-title">
+        <section id="about-story">
             <h2 id="story-title">Our story</h2>
             <picture class="story-image story-image-left">
                 <source srcset="../Images/Restaurant/UmochiShopfront.webp" type="image/webp">
-                <img src="../Images/Restaurant/UmochiShopfront.jpg" alt="Umochi restaurant entrance under cherry blossoms" width="800" height="1067" loading="lazy">
+                <img src="../Images/Restaurant/UmochiShopfront.jpg" alt="Umochi restaurant entrance under cherry blossoms" width="800" height="1067">
             </picture>
             <p>Umochi is a small family kitchen on Denny Street in Tralee. We make sushi fresh by hand and prepare every roll and bowl to order. The recipes come from traditional Japanese cooking, with a few changes of our own.</p>
             <p>Our menu has sushi, starters, ramen, desserts and drinks. Come for a quick lunch, a family dinner or a celebration.</p>
             <p>Order a few plates to share and enjoy the evening. You can also book a table online.</p>
         </section>
 
-        <section id="about-links" aria-labelledby="links-title">
+        <section id="about-links">
             <h2 id="links-title">Learn more</h2>
             <p>Curious about Japanese food? These sites are worth a visit.</p>
             <ul id="about-links-list">
-                <li>
+                <li class="first-item">
                     <a class="learn-link" href="https://www.japan.travel/en/guide/sushi-in-japan/" target="_blank" rel="noopener">
                         <span>
                             <strong>Sushi in Japan</strong>
@@ -98,13 +216,13 @@
             </ul>
         </section>
 
-        <section id="about-contact" aria-labelledby="contact-title">
+        <section id="about-contact">
             <div id="about-contact-intro">
                 <h2 id="contact-title">Get in touch</h2>
                 <p>Found a problem on the website or have something else to tell us? Leave a message and we will get back to you.</p>
                 <table id="contact-details">
                     <tbody>
-                        <tr><th scope="row">Email</th><td><a href="mailto:support@umochi.ie">support@umochi.ie</a></td></tr>
+                        <tr><th scope="row">Email</th><td><a href="mailto:T00305258@mymtu.ie">support@umochi.ie</a></td></tr>
                         <tr><th scope="row">Phone</th><td><a href="tel:+15550123456">+1 (555) 012-3456</a></td></tr>
                     </tbody>
                 </table>
@@ -123,23 +241,23 @@
                 </fieldset>
                 <div class="field">
                     <label for="contact-name">Name</label>
-                    <input type="text" id="contact-name" name="name" autocomplete="name" required placeholder="John Doe">
+                    <input type="text" id="contact-name" name="name" required placeholder="John Doe">
                 </div>
                 <div class="field">
                     <label for="contact-email">Email</label>
-                    <input type="email" id="contact-email" name="email" autocomplete="email" required placeholder="john@example.com">
+                    <input type="email" id="contact-email" name="email" required placeholder="john@example.com">
                 </div>
                 <div class="field">
                     <label for="contact-message">Message</label>
                     <textarea id="contact-message" name="message" rows="5" required placeholder="Tell us what happened or what is on your mind"></textarea>
                 </div>
-                <button id="send-message" type="submit" aria-label="Send message">
+                <button id="send-message" type="submit">
                     <img src="../Icons/send.svg" alt="" width="24">
                 </button>
             </form>
         </section>
 
-        <section id="about-visit" aria-labelledby="visit-title">
+        <section id="about-visit">
             <div id="about-visit-content">
                 <h2 id="visit-title">Find Umochi</h2>
                 <address>Denny Street, Tralee, Co. Kerry</address>
@@ -166,24 +284,53 @@
                 <a class="about-link" href="https://www.google.com/maps/search/?api=1&query=Denny+Street,+Tralee,+Co.+Kerry,+Ireland" target="_blank" rel="noopener">Get directions →</a>
             </div>
             <div id="about-map">
-                <iframe title="Map showing the Umochi restaurant location" src="https://www.google.com/maps?q=Denny+Street,+Tralee,+Co.+Kerry,+Ireland&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                <iframe title="Map showing the Umochi restaurant location" src="https://www.google.com/maps?q=Denny+Street,+Tralee,+Co.+Kerry,+Ireland&output=embed" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
             </div>
         </section>
     </main>
 
-    <site-footer root="../"></site-footer>
+    <footer>
+        <span id="footer-logo">umochi</span>
 
-    <button id="to-top" aria-label="Back to top">
-        <img src="../Icons/arrow-up.svg" alt="" width="24">
-    </button>
+        <nav id="footer-nav">
+            <h3>Explore</h3>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li>
+                    <a href="../Pages/menu.html">Menu</a>
+                    <ul>
+                        <li><a href="../Pages/menu.html">Sushi</a></li>
+                        <li><a href="../Pages/menu.html">Starters</a></li>
+                        <li><a href="../Pages/menu.html">Ramen</a></li>
+                        <li><a href="../Pages/menu.html">Desserts</a></li>
+                        <li><a href="../Pages/menu.html">Drinks</a></li>
+                    </ul>
+                </li>
+                <li><a href="../Pages/about.html">About</a></li>
+                <li><a href="../Pages/book.html">Book a table</a></li>
+                <li><a href="../Pages/checkout.html">Basket</a></li>
+                <li><a href="../Pages/sitemap.html">Sitemap</a></li>
+            </ul>
+        </nav>
 
-    <script src="../Components/Header.js"></script>
-    <script src="../Components/Footer.js"></script>
-    <script src="../Scripts/hamburger-button.js"></script>
-    <script src="../Scripts/to-top.js"></script>
-    <script src="../Data/productsDB.js"></script>
-    <script src="../Scripts/cart-data.js"></script>
-    <script src="../Scripts/mini-basket.js"></script>
+        <div id="footer-contact">
+            <h3>Contact</h3>
+            <address>
+                <a href="mailto:T00305258@mymtu.ie">support@umochi.ie</a>
+                <a href="tel:+15550123456">+1 (555) 012-3456</a>
+            </address>
+        </div>
+
+        <div id="footer-hours">
+            <h3>Opening hours</h3>
+            <p><span>Mon – Thu</span> 12:00 – 22:00</p>
+            <p><span>Fri – Sat</span> 12:00 – 23:00</p>
+            <p><span>Sunday</span> 13:00 – 21:00</p>
+        </div>
+
+        <p id="footer-copyright"><a id="back-to-top" href="#" title="Back to top"><img src="../Icons/arrow-up.svg" alt="Back to top" width="20"></a>&copy; 2026 Umochi. All rights reserved.</p>
+    </footer>
+
 </body>
 
 </html>
